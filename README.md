@@ -9,7 +9,7 @@ Small, quiet things, made with care. This is the home page, at **[healtoletgo.gi
 
 ## The mark
 
-`logo/` holds the mark: `logo.svg` (vector), `avatar.png` (1024 square on paper: the organization picture; `avatar-night.png` the same on ink), `logo-1024.png` (transparent), `logo-512.png` and `logo-192.png`, `apple-touch-icon.png`, `favicon-32.png` and `favicon-16.png`, and `social-day.png` / `social-night.png` (1280 × 640 link previews).
+`logo/` holds the mark: `logo.svg` (vector), `avatar.png` (1024 square on paper: the organization picture; `avatar-night.png` the same on ink), `logo-1024.png` (transparent), `logo-512.png` and `logo-192.png`, `apple-touch-icon.png`, `favicon-32.png` and `favicon-16.png`, and `social-day.png` / `social-night.png` (1280 × 640 link previews). `dharmatiles.svg` is Dharma Tiles' mark, shown on the home page; Bell & Silence's is drawn inline.
 
 It was drawn by a small generator: a classic yin-yang, wound, its tails drawn out, each half split by two streaks. Its settings:
 
