@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Heal to Let Go</title>
+<meta name="description" content="Small, quiet things, made with care.">
+<meta name="theme-color" content="#fbfaf6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="logo/logo.svg" type="image/svg+xml">
+<link rel="icon" href="logo/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="logo/apple-touch-icon.png">
+<meta property="og:title" content="Heal to Let Go">
+<meta property="og:description" content="Small, quiet things, made with care.">
+<meta property="og:image" content="https://healtoletgo.github.io/logo/social-day.png">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+  // the chosen mode, before anything is drawn: day, night, or the system's
+  try { const m = localStorage.getItem('mode'); if (m) document.documentElement.dataset.mode = m; } catch {}
+</script>
+<style>
+  :root { --bg: #fbfaf6; --ink: #1a1a19; --soft: #6f6d68; --line: #e4e2dc; color-scheme: light; }
+  :root[data-mode=night] { --bg: #141413; --ink: #ecebe6; --soft: #96938c; --line: #2b2a28; color-scheme: dark; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-mode=day]) { --bg: #141413; --ink: #ecebe6; --soft: #96938c; --line: #2b2a28; color-scheme: dark; }
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 17px/1.6 ui-serif, "Iowan Old Style", Palatino, Georgia, serif;
+    display: grid; place-items: center; grid-template-columns: minmax(0, 1fr);
+    padding: max(6vh, 32px) max(6vw, 20px, env(safe-area-inset-left)) max(6vh, 32px) max(6vw, 20px, env(safe-area-inset-right));
+    transition: background .4s, color .4s;
+  }
+  main { width: min(100%, 30rem); text-align: center; }
+  .mark { width: clamp(120px, 34vw, 176px); height: auto; display: block; margin: 0 auto 2.2rem; }
+  h1 { font-weight: 400; font-size: clamp(1.6rem, 5vw, 2rem); letter-spacing: .02em; margin: 0 0 .4rem; }
+  .lede { color: var(--soft); margin: 0 0 3rem; }
+  ul { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+  li { border-bottom: 1px solid var(--line); }
+  a.work { display: block; padding: 1.15rem .5rem; color: inherit; text-decoration: none; transition: opacity .2s; }
+  a.work:hover { opacity: .62; }
+  a.work:focus-visible, button:focus-visible { outline: 1px solid var(--ink); outline-offset: 4px; border-radius: 2px; }
+  .name { display: block; font-size: 1.2rem; }
+  .what { display: block; color: var(--soft); font-size: .95rem; }
+  footer { margin-top: 3rem; display: flex; justify-content: center; align-items: center; gap: 1.4rem; font-size: .9rem; }
+  footer a { color: var(--soft); text-decoration: none; }
+  footer a:hover { color: var(--ink); }
+  button {
+    font: inherit; font-size: .9rem; color: var(--soft); background: none; border: 0; padding: .3rem; cursor: pointer;
+    display: inline-flex; align-items: center; gap: .45rem;
+  }
+  button:hover { color: var(--ink); }
+  button svg { width: 14px; height: 14px; }
+  @media (prefers-reduced-motion: reduce) { body, a.work { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <img class="mark" src="logo/logo.svg" width="176" height="176" alt="A black and a white swirl, turning into each other">
+  <h1>Heal to Let Go</h1>
+  <p class="lede">Small, quiet things, made with care.</p>
+  <ul>
+    <li><a class="work" href="https://shawn-vincent.github.io/bell-and-silence/">
+      <span class="name">Bell &amp; Silence</span>
+      <span class="what">A meditation timer of bells and silences.</span>
+    </a></li>
+    <li><a class="work" href="https://shawn-vincent.github.io/dharmatiles/">
+      <span class="name">Dharma Tiles</span>
+      <span class="what">Printable terrain tiles, grown from a few lines of text.</span>
+    </a></li>
+  </ul>
+  <footer>
+    <a href="https://github.com/healtoletgo">GitHub</a>
+    <button id="mode" type="button" aria-label="Switch between day and night">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor"/><path d="M8 1a7 7 0 0 1 0 14z" fill="currentColor"/></svg>
+      <span id="mode-name"></span>
+    </button>
+  </footer>
+</main>
+<script>
+  const root = document.documentElement, label = document.getElementById('mode-name');
+  const night = () => root.dataset.mode ? root.dataset.mode === 'night' : matchMedia('(prefers-color-scheme: dark)').matches;
+  const show = () => { label.textContent = night() ? 'Day' : 'Night'; };
+  document.getElementById('mode').addEventListener('click', () => {
+    root.dataset.mode = night() ? 'day' : 'night';
+    try { localStorage.setItem('mode', root.dataset.mode); } catch {}
+    show();
+  });
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', show);
+  show();
+</script>
+</body>
+</html>
