@@ -24,6 +24,7 @@
   @media (prefers-color-scheme: dark) {
     :root:not([data-mode=day]) { --bg: #141413; --ink: #ecebe6; --soft: #a8a59e; --line: #2b2a28; --leafL: #f3eee4; --leafR: #b5c391; color-scheme: dark; }
   }
+  :root { --turn: 1.4s; }
   * { box-sizing: border-box; }
   html, body { height: 100%; }
   body {
@@ -31,9 +32,10 @@
     font: 17px/1.6 ui-serif, "Iowan Old Style", Palatino, Georgia, serif;
     display: grid; place-items: center; grid-template-columns: minmax(0, 1fr);
     padding: max(6vh, 32px) max(6vw, 20px, env(safe-area-inset-left)) max(6vh, 32px) max(6vw, 20px, env(safe-area-inset-right));
-    transition: background .4s, color .4s;
+    transition: background var(--turn) ease-in-out, color var(--turn) ease-in-out;
   }
   main { width: min(100%, 36rem); text-align: center; }
+  .leafL, .leafR, .logo.tiles { transition: fill var(--turn) ease-in-out, background var(--turn) ease-in-out; }
   .mark { width: clamp(120px, 34vw, 176px); height: auto; display: block; margin: 0 auto 2.2rem; }
   h1 { font-weight: 400; font-size: clamp(1.6rem, 5vw, 2rem); margin: 0 0 .4rem; }
   .lede { color: var(--soft); margin: 0 0 3rem; }
@@ -86,10 +88,31 @@
 <script>
   const root = document.documentElement;
   const night = () => root.dataset.mode ? root.dataset.mode === 'night' : matchMedia('(prefers-color-scheme: dark)').matches;
+  // The mark turns half a circle with the page, so its black and white trade places: always the same way round,
+  // as a living thing would, gathering itself, swinging a little past and settling back.
+  const mark = document.querySelector('.mark'), still = matchMedia('(prefers-reduced-motion: reduce)');
+  let angle = night() ? 180 : 0, spin = null;
+  mark.style.transform = `rotate(${angle}deg)`;
+  const now = () => { const m = new DOMMatrix(getComputedStyle(mark).transform); const a = Math.atan2(m.b, m.a)*180/Math.PI; return a + 360*Math.round((angle - a)/360); };
+  function turn() {
+    const from = spin ? now() : angle, to = angle += 180;
+    spin?.cancel(); mark.style.transform = `rotate(${to}deg)`;
+    if (still.matches) return;
+    const ms = parseFloat(getComputedStyle(root).getPropertyValue('--turn')) * 1000, d = to - from;
+    spin = mark.animate([
+      { transform: `rotate(${from}deg) scale(1)`, easing: 'cubic-bezier(.5,0,.3,1)' },
+      { transform: `rotate(${from + d*1.045}deg) scale(.975)`, offset: .72, easing: 'cubic-bezier(.4,0,.6,1)' },
+      { transform: `rotate(${from + d*.99}deg) scale(.995)`, offset: .88, easing: 'cubic-bezier(.4,0,.4,1)' },
+      { transform: `rotate(${to}deg) scale(1)` },
+    ], { duration: ms });
+    spin.onfinish = () => { spin = null; };
+  }
   document.getElementById('mode').addEventListener('click', () => {
     root.dataset.mode = night() ? 'day' : 'night';
     try { localStorage.setItem('mode', root.dataset.mode); } catch {}
+    turn();
   });
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { if (!root.dataset.mode) turn(); });
 </script>
 </body>
 </html>
