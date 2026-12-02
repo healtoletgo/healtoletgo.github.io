@@ -20,9 +20,9 @@
 </script>
 <style>
   :root { --bg: #fbfaf6; --ink: #1a1a19; --soft: #6f6d68; --line: #e4e2dc; --leafL: #3f533a; --leafR: #7a8f63; color-scheme: light; }
-  :root[data-mode=night] { --bg: #141413; --ink: #ecebe6; --soft: #96938c; --line: #2b2a28; --leafL: #f3eee4; --leafR: #b5c391; color-scheme: dark; }
+  :root[data-mode=night] { --bg: #141413; --ink: #ecebe6; --soft: #a8a59e; --line: #2b2a28; --leafL: #f3eee4; --leafR: #b5c391; color-scheme: dark; }
   @media (prefers-color-scheme: dark) {
-    :root:not([data-mode=day]) { --bg: #141413; --ink: #ecebe6; --soft: #96938c; --line: #2b2a28; --leafL: #f3eee4; --leafR: #b5c391; color-scheme: dark; }
+    :root:not([data-mode=day]) { --bg: #141413; --ink: #ecebe6; --soft: #a8a59e; --line: #2b2a28; --leafL: #f3eee4; --leafR: #b5c391; color-scheme: dark; }
   }
   * { box-sizing: border-box; }
   html, body { height: 100%; }
@@ -35,7 +35,7 @@
   }
   main { width: min(100%, 36rem); text-align: center; }
   .mark { width: clamp(120px, 34vw, 176px); height: auto; display: block; margin: 0 auto 2.2rem; }
-  h1 { font-weight: 400; font-size: clamp(1.6rem, 5vw, 2rem); letter-spacing: .02em; margin: 0 0 .4rem; }
+  h1 { font-weight: 400; font-size: clamp(1.6rem, 5vw, 2rem); margin: 0 0 .4rem; }
   .lede { color: var(--soft); margin: 0 0 3rem; }
   ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
   @media (max-width: 560px) { ul { grid-template-columns: minmax(0, 1fr); } }
@@ -45,8 +45,8 @@
   .leafL { fill: var(--leafL); } .leafR { fill: var(--leafR); }
   a.work:hover { opacity: .62; }
   a.work:focus-visible, button:focus-visible { outline: 1px solid var(--ink); outline-offset: 4px; border-radius: 2px; }
-  .name { display: block; font-size: 1.2rem; }
-  .what { display: block; color: var(--soft); font-size: .95rem; }
+  .name { display: block; }
+  .what { display: block; color: var(--soft); font-size: .95rem; text-wrap: balance; }
   footer { margin-top: 3rem; display: flex; justify-content: center; align-items: center; gap: 1.4rem; font-size: .9rem; }
   footer a { color: var(--soft); text-decoration: none; display: inline-flex; padding: .3rem; }
   footer svg { width: 18px; height: 18px; display: block; }
