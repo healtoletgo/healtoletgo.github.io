@@ -91,11 +91,11 @@
   // The mark turns half a circle with the page, so its black and white trade places: always the same way round,
   // as a living thing would, gathering itself, swinging a little past and settling back.
   const mark = document.querySelector('.mark'), still = matchMedia('(prefers-reduced-motion: reduce)');
-  let angle = night() ? 180 : 0, spin = null;
+  let angle = night() ? -180 : 0, spin = null;
   mark.style.transform = `rotate(${angle}deg)`;
   const now = () => { const m = new DOMMatrix(getComputedStyle(mark).transform); const a = Math.atan2(m.b, m.a)*180/Math.PI; return a + 360*Math.round((angle - a)/360); };
   function turn() {
-    const from = spin ? now() : angle, to = angle += 180;
+    const from = spin ? now() : angle, to = angle -= 180; // counterclockwise
     spin?.cancel(); mark.style.transform = `rotate(${to}deg)`;
     if (still.matches) return;
     const ms = parseFloat(getComputedStyle(root).getPropertyValue('--turn')) * 1000, d = to - from;
