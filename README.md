@@ -4,8 +4,8 @@
 
 Small, quiet things, made with care. This is the home page, at **[healtoletgo.com](https://healtoletgo.com/)**.
 
-- **[Bell & Silence](https://shawn-vincent.github.io/bell-and-silence/)**: a meditation timer of bells and silences.
-- **[Dharmatiles](https://shawn-vincent.github.io/dharmatiles/)**: printable terrain tiles, grown from a few lines of text.
+- **[Bell & Silence](https://bell.healtoletgo.com/)**: a meditation timer of bells and silences.
+- **[Dharmatiles](https://dharmatiles.healtoletgo.com/)**: printable terrain tiles, grown from a few lines of text.
 
 ## The mark
 
