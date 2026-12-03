@@ -2,7 +2,7 @@
 
 # Heal to Let Go
 
-Small, quiet things, made with care. This is the home page, at **[healtoletgo.github.io](https://healtoletgo.github.io/)**.
+Small, quiet things, made with care. This is the home page, at **[healtoletgo.com](https://healtoletgo.com/)**.
 
 - **[Bell & Silence](https://shawn-vincent.github.io/bell-and-silence/)**: a meditation timer of bells and silences.
 - **[Dharmatiles](https://shawn-vincent.github.io/dharmatiles/)**: printable terrain tiles, grown from a few lines of text.
