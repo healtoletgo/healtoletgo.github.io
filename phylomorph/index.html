@@ -58,10 +58,6 @@
       padding: 30px clamp(16px, 3vw, 46px) 24px;
     }
     .mast {
-      display: flex;
-      align-items: end;
-      justify-content: space-between;
-      gap: 20px;
       margin-bottom: 23px;
     }
     .name {
@@ -409,23 +405,35 @@
         display: none;
       }
     }
-    @media (max-width: 700px) {
+    @media (max-width: 700px), (orientation: portrait) and (max-width: 1100px) {
       .shell {
         padding-top: 21px;
       }
       .mast {
-        align-items: start;
-        flex-direction: column;
-        gap: 13px;
         margin-bottom: 13px;
       }
+      html {
+        scroll-padding-top: calc(46vh + 16px);
+      }
       .work {
-        grid-template-columns: 1fr;
+        display: flex;
+        flex-direction: column;
       }
       .stage {
-        min-height: 0;
-        height: auto;
-        aspect-ratio: 1.1;
+        position: sticky;
+        top: max(8px, env(safe-area-inset-top));
+        z-index: 2;
+        min-height: 210px;
+        height: min(44vh, 460px);
+        flex: none;
+      }
+      @supports (height: 1svh) {
+        html {
+          scroll-padding-top: calc(46svh + 16px);
+        }
+        .stage {
+          height: min(44svh, 460px);
+        }
       }
       .panel {
         display: grid;
@@ -442,7 +450,12 @@
         gap: 5px;
       }
     }
-    @media (max-width: 400px) {
+    .panel .player {
+      grid-column: 1 / -1;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    @media (max-width: 520px) {
       .panel {
         grid-template-columns: 1fr;
       }
@@ -472,12 +485,6 @@
           <h1>Breathing Meadow</h1>
           <p class="subtitle">A figure, a flowering stem and moving ink share the same breath and light.</p>
         </div>
-        <div class="player">
-          <button class="button" id="motion" type="button">Pause</button>
-          <button class="button main" id="pulse" type="button">
-            <span class="spark" aria-hidden="true"></span>Release ink
-          </button>
-        </div>
       </header>
 
       <div class="work">
@@ -502,6 +509,12 @@
         </section>
 
         <form class="panel" aria-label="Scene controls">
+          <div class="player">
+            <button class="button" id="motion" type="button">Pause</button>
+            <button class="button main" id="pulse" type="button">
+              <span class="spark" aria-hidden="true"></span>Release ink
+            </button>
+          </div>
           <fieldset class="group">
             <legend>Air and light</legend>
             <div class="row">
