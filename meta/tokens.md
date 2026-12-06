@@ -57,3 +57,5 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: folded cross-section (continued, wt-stroke, prototype) | 93,688 (cumulative) | 20 | 176 s | done; subtle |
 | 2026-12-06 | builder | Sonnet | Phylomorph: fold reads, veins grooved (continued, prototype) | 97,350 (cumulative) | 5 | 46 s | partial; clipping |
 | 2026-12-06 | builder | Sonnet | Phylomorph: grooved veins, orb 0.6 (continued, prototype) | 100,985 (cumulative) | 10 | 101 s | done |
+| 2026-12-06 | Explore | (default) | Map the three render pipelines (very thorough) | 140,402 | 23 | 132 s | done; found the back/colour bug |
+| 2026-12-06 | orin | Opus | Review: form makes surfaces, matter renders (one read) | 15,962 | 1 | 8 s | concerns; taken but one |
