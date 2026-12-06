@@ -32,3 +32,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: merge across things at one depth, leaf identical at rest, massOf (continued, prototype) | 106,107 (cumulative) | 11 | 119 s | done; vein spikes while loosened |
 | 2026-12-06 | builder | Sonnet | Phylomorph: vein spikes (continued, prototype) | 108,547 (cumulative) | 2 | 39 s | done; veins as ridges (relief) |
 | 2026-12-06 | builder | Sonnet | Phylomorph: orb light + premultiplied fix + haze row (fresh, own worktree, prototype) | 53,543 | 20 | 86 s | done |
+| 2026-12-06 | builder | Sonnet | Phylomorph phase 3a: hand column (fresh, pub worktree, prototype) | 76,982 | 27 | 170 s | done; small, uneven beads |
