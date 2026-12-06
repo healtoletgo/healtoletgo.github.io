@@ -69,3 +69,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: peak at surface colour, exposure 0.85 (fresh, wt-path, prototype) | 56,512 | 16 | 138 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph: leaf arch, hand occlusion cap, sun glow (continued, prototype) | 66,544 (cumulative) | 10 | 438 s | done; sun unverified |
 | 2026-12-06 | builder | Sonnet | Phylomorph: sun core, veins wider, hand measured (continued, prototype) | 79,450 (cumulative) | 13 | 160 s | partial |
+| 2026-12-06 | builder | Sonnet | Phylomorph: hand darkness (continued, prototype) | 90,677 (cumulative) | 13 | 226 s | partial; fix was a mesh-only branch, sent back |
