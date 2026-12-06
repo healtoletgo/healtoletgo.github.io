@@ -61,3 +61,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | orin | Opus | Review: form makes surfaces, matter renders (one read) | 15,962 | 1 | 8 s | concerns; taken but one |
 | 2026-12-06 | builder | Sonnet | Phylomorph rendering step 1 cleanups (fresh, wt-stroke, prototype) | 96,913 | 33 | 252 s | 5/6 done; hand regression found on review |
 | 2026-12-06 | builder | Sonnet | Phylomorph: crumpled hand bisect + occlusion own-slope rule (continued, prototype) | 123,895 (cumulative) | 42 | 399 s | done |
+| 2026-12-06 | builder | Sonnet | Phylomorph rendering step 2: one path (fresh, wt-path, production) | 108,391 | 53 | 1039 s | done; kind branches 7 to 2 |
