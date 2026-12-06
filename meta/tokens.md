@@ -45,4 +45,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: orb adds light (FACING, reach) (continued, wt-stroke, prototype) | 121,483 (cumulative) | 24 | 265 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph: relief grain, sheen/relief on every thing (continued, prototype) | 75,694 (cumulative) | 8 | 74 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph: pattern prototype (continued, prototype) | 90,155 (cumulative) | 12 | 97 s | done; colour axis only, no mask |
-| 2026-12-06 | orin | Opus | Review: pattern term shape (context inline + 2 short reads) | n/a | - | - | drifting; fixes taken |
+| 2026-12-06 | orin | Opus | Review: pattern term shape (context inline) | 10,956 | 0 | 5 s | drifting; fixes taken |
