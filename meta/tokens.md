@@ -26,3 +26,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: remove lit + orbit on every example (continued, own worktree, prototype) | 127,679 (cumulative) | 31 | 265 s | done; person flat at night, hill bands |
 | 2026-12-06 | builder | Sonnet | Phylomorph scene: skin coloured, hills one mound (continued, own worktree, prototype) | 137,117 (cumulative) | 7 | 63 s | done; faint bands near ground |
 | 2026-12-06 | builder | Sonnet | Phylomorph: leaf full size, drop holds leaf ink (continued, prototype) | 81,670 (cumulative) | 9 | 143 s | partial; drop huge, veins embossed, verbs.ts skipped |
+| 2026-12-06 | builder | Sonnet | Phylomorph: smooth orbit (continued, prototype) | 141,925 (cumulative) | 4 | 40 s | done |
