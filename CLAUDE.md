@@ -7,7 +7,7 @@ healtoletgo.com. Work here reaches out to the sibling projects in ~/projects:
 | --- | --- | --- |
 | this site | healtoletgo/healtoletgo.github.io | healtoletgo.com |
 | dharmatiles | healtoletgo/dharmatiles | dharmatiles.healtoletgo.com |
-| bellsynth, to become bellandsilence | healtoletgo/bell-and-silence | bell.healtoletgo.com |
+| bellandsilence (was bellsynth) | healtoletgo/bell-and-silence | bell.healtoletgo.com |
 | phylomorph, split out of bellsynth | healtoletgo/phylomorph | healtoletgo.com/phylomorph/ |
 
 **Start here:** the latest file in `meta/history/`. Today that is `2026-12-06-reorg-handoff.md`: the reorganization in
