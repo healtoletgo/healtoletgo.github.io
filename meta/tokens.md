@@ -92,3 +92,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: backlit colour without neon (continued, wt-path, prototype) | 162,314 (cumulative) | 21 | 266 s | done; backlit too dark |
 | 2026-12-06 | builder | Sonnet | Phylomorph: fingers curl with breath (fresh, pub, prototype) | 50,345 | 19 | 75 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph: translucency as light in the volume (fresh, wt-trans, production; refs) | 187,196 | 67 | 1053 s | done; weak direction |
+| 2026-12-06 | builder | Sonnet | Phylomorph: transparency as glass (fresh, wt-glass, production; refs) | 105,444 | 38 | 494 s | done; merge conflict with translucency |
