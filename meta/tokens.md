@@ -70,3 +70,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: leaf arch, hand occlusion cap, sun glow (continued, prototype) | 66,544 (cumulative) | 10 | 438 s | done; sun unverified |
 | 2026-12-06 | builder | Sonnet | Phylomorph: sun core, veins wider, hand measured (continued, prototype) | 79,450 (cumulative) | 13 | 160 s | partial |
 | 2026-12-06 | builder | Sonnet | Phylomorph: hand darkness (continued, prototype) | 90,677 (cumulative) | 13 | 226 s | partial; fix was a mesh-only branch, sent back |
+| 2026-12-06 | builder | Sonnet | Phylomorph: one wrapped light law for all (continued, prototype) | 92,725 (cumulative) | 14 | 309 s | done |
