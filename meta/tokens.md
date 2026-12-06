@@ -21,3 +21,5 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph grid: edge spikes + shaded leaf live (continued, prototype) | 145,315 (cumulative) | 45 | 481 s | done; veins vanished (crossfade) found on review |
 | 2026-12-06 | builder | Sonnet | Phylomorph: translucency 1 whole body + light ellipse (continued, own worktree, prototype) | 62,269 (cumulative) | 6 | 37 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph: veins keep their ink in the parting (fresh, pub worktree, per-drop colour in library) | 57,344 | 21 | 124 s | partial; beads too big, pop, spikes |
+| 2026-12-06 | builder | Sonnet | Phylomorph: leaf parting mass + no pop (continued, prototype) | 67,281 (cumulative) | 30 | 241 s | done; small nubs on gather |
+| 2026-12-06 | builder | Sonnet | Phylomorph: light orbit through depth, then lit reverted (continued, prototype) | 78,342 (cumulative) | 17 | 119 s | done |
