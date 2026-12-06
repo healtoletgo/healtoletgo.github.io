@@ -89,3 +89,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: stray lines on the hand (fresh, wt-path, prototype) | 75,712 | 35 | 461 s | done; also most leaf specks |
 | 2026-12-06 | builder | Sonnet | Phylomorph: leaf quilting stronger (continued, wt-leaf, prototype) | 96,024 (cumulative) | 41 | 684 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph: subsurface scattering (fresh, wt-path, prototype; method named) | 131,265 | 59 | 696 s | done; mild; backlit garish |
+| 2026-12-06 | builder | Sonnet | Phylomorph: backlit colour without neon (continued, wt-path, prototype) | 162,314 (cumulative) | 21 | 266 s | done; backlit too dark |
