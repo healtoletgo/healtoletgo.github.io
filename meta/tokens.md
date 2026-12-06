@@ -106,4 +106,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: branch reaching in, gold drop (continued, pub, prototype) | 111,174 (cumulative) | 7 | 149 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph: MakeHuman age bake (fresh, wt-age, production) | 175,800 | 68 | 890 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph: recover stranded check scripts (fresh, wt-scripts, production) | (running) | - | - | 3 checks fail on main |
-| 2026-12-06 | builder | Sonnet | Phylomorph: leaf jump cause + side (fresh, pub, prototype; method named) | 45,117+ | 11+ | 70 s+ | done |
+| 2026-12-06 | builder | Sonnet | Phylomorph: leaf jump cause + side (fresh, pub, prototype; method named) | 48,660 (cumulative) | 15 | 119 s | done |
