@@ -93,3 +93,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: fingers curl with breath (fresh, pub, prototype) | 50,345 | 19 | 75 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph: translucency as light in the volume (fresh, wt-trans, production; refs) | 187,196 | 67 | 1053 s | done; weak direction |
 | 2026-12-06 | builder | Sonnet | Phylomorph: transparency as glass (fresh, wt-glass, production; refs) | 105,444 | 38 | 494 s | done; merge conflict with translucency |
+| 2026-12-06 | builder | Sonnet | Phylomorph: glass merge resolution (continued, wt-glass) | 112,800 (cumulative) | 6 | 111 s | done; shipped |
