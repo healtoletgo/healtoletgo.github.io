@@ -12,3 +12,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | orin | Opus | Review: prototype/production mode in briefs (context given inline, nothing read) | 10,946 | 0 | 4 s | minor concerns, all taken |
 | 2026-12-06 | builder | Sonnet | Phylomorph home grid: Plain row, no glow on parting, rainbow (prototype) | 57,175 | 15 | 90 s | done; 3 faults found on look |
 | 2026-12-06 | builder | Sonnet | Phylomorph home grid: 3 fixes (continued, prototype) | 62,772 (cumulative for the agent) | 20 | 143 s | partial; leaf glow faint |
+| 2026-12-06 | builder | Sonnet | Phylomorph grid: only the named effect per cell (continued, prototype) | 68,321 (cumulative) | 4 | 26 s | partial; leaf parting still a blob |
