@@ -50,4 +50,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: back face rebuilt after lost reset + fixes (continued, wt-stroke, prototype) | 107,230 (cumulative) | 41 | 334 s | done; thickness weak; cost inflated by the lost work |
 | 2026-12-06 | builder | Sonnet | Phylomorph: parting over two breaths, leaf match (fresh, wt-leaf, prototype) | 49,047 | 11 | 64 s | done; diff 0 |
 | 2026-12-06 | builder | Sonnet | Phylomorph: first-person right hand (fresh, pub, prototype) | 75,909 | 54 | 423 s | partial; pose wrong, over budget (trial tuning) |
-| 2026-12-06 | builder | Sonnet | Phylomorph: hand pose retry (continued, pub) | 75,909+ (not reported) | - | - | blocked on bone axes; approach replaced |
+| 2026-12-06 | builder | Sonnet | Phylomorph: hand pose retry (continued, pub) | 86,881 (cumulative) | 69 (cumulative) | 629 s (cumulative) | blocked on bone axes; approach replaced |
