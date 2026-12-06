@@ -39,3 +39,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: leaves drift with the breath (continued, wt-leaf, prototype) | 126,499 (cumulative) | 6 | 42 s | done; form card leaves not yet |
 | 2026-12-06 | builder | Sonnet | Phylomorph: against term (continued, wt-stroke, prototype) | 84,657 (cumulative) | 4 | 60 s | partial; side-away term remains, design question |
 | 2026-12-06 | orin | Opus | Review: ambient light (context inline) | 10,896 | 0 | 5 s | small concerns, taken |
+| 2026-12-06 | builder | Sonnet | Phylomorph: hand upright, own view (continued, pub, prototype) | 113,711 (cumulative) | 11 | 122 s | done; ragged forearm edge |
