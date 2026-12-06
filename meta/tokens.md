@@ -30,3 +30,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: area divide, stable assignment (continued, prototype) | 92,652 (cumulative) | 15 | 283 s | partial; veins embossed, bead sizes differ |
 | 2026-12-06 | builder | Sonnet | Phylomorph: light only on matter (continued, prototype) | 152,913 (cumulative) | 11 | 90 s | done; scene lost sky glow, held |
 | 2026-12-06 | builder | Sonnet | Phylomorph: merge across things at one depth, leaf identical at rest, massOf (continued, prototype) | 106,107 (cumulative) | 11 | 119 s | done; vein spikes while loosened |
+| 2026-12-06 | builder | Sonnet | Phylomorph: vein spikes (continued, prototype) | 108,547 (cumulative) | 2 | 39 s | done; veins as ridges (relief) |
