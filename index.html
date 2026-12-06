@@ -40,7 +40,9 @@
   h1 { font-weight: 400; font-size: clamp(1.6rem, 5vw, 2rem); margin: 0 0 .4rem; }
   .lede { color: var(--soft); margin: 0 0 3rem; }
   ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
-  @media (max-width: 560px) { ul { grid-template-columns: minmax(0, 1fr); } }
+  /* an odd last card sits centred under the others */
+  li:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - .5rem); }
+  @media (max-width: 560px) { ul { grid-template-columns: minmax(0, 1fr); } li:last-child:nth-child(odd) { width: auto; justify-self: stretch; } }
   a.work { display: flex; flex-direction: column; align-items: center; height: 100%; padding: 1.8rem 1.2rem 1.6rem; color: inherit; text-decoration: none; transition: opacity .2s; }
   .logo { width: 64px; height: 64px; margin-bottom: 1rem; display: block; }
   .logo.tiles { background: var(--ink); -webkit-mask: url("logo/dharmatiles.svg") center / contain no-repeat; mask: url("logo/dharmatiles.svg") center / contain no-repeat; }
@@ -76,6 +78,11 @@
       <span class="logo tiles" aria-hidden="true"></span>
       <span class="name">Dharmatiles</span>
       <span class="what">Printable terrain tiles, grown from a few lines of text.</span>
+    </a></li>
+    <li><a class="work" href="https://phylomorph.healtoletgo.com/">
+      <svg class="logo" viewBox="0 0 100 100" aria-hidden="true"><path class="leafL" d="M50 52C48 38 38 28 20 26c0 16 12 26 30 26z"/><path class="leafR" d="M50 52C50 32 62 16 84 10c2 22-12 38-34 42z"/><path d="M50 50C50 50 32 70 32 80a18 18 0 0 0 36 0C68 70 50 50 50 50z" fill="#d6a64b"/></svg>
+      <span class="name">Phylomorph</span>
+      <span class="what">Plants, land and the human body, drawn in living ink.</span>
     </a></li>
   </ul>
   <footer>
