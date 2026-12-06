@@ -74,7 +74,7 @@
   <li><strong>Spawn to keep bulk out of the main thread:</strong> broad searches, large files and logs, transcripts, iterative debugging, collecting screenshots, repetitive changes.</li>
   <li><strong>Cheapest reliable means first:</strong> a script, then a runner, then a builder. The designer's own effort goes to judgment.</li>
   <li><strong>Continue or renew deliberately.</strong> Follow-ups on the same work go to the same agent through SendMessage while its context is still relevant. Start fresh when the work changes, when old history dominates, or when a fresh eye is the point.</li>
-  <li><strong>At most two heavy agents at once</strong>, on independent work, never on the same files. Use a worktree when they must touch neighbouring code.</li>
+  <li><strong>One worktree per builder.</strong> Builders run side by side when each has its own git worktree, named in its brief's scope, and none works in the main checkout. Their thinking costs the machine nothing. The limit is what runs on it: about two builds, test runs or headless browsers at once on a 12-core Mac, and each local server on its own port. The designer brings the work together on main in small commits and publishes each as it is looked at. Two builders never edit the same file at the same time, even in separate worktrees; split the work by file or run it in turn.</li>
   <li><strong>No speculative agents.</strong> Each one serves a request or a step the task needs.</li>
 </ol>
 
@@ -86,7 +86,7 @@ intent      why it matters, where following the letter could miss the point
 decided     words, design sections, standing rules (port the look;
             every property on every thing)
 authority   what it may decide on its own
-scope       files and line ranges; what not to open
+scope       the worktree to work in; files and line ranges; what not to open
 acceptance  the check that proves it: a command, a picture, a diff
 budget      tool calls or minutes, in proportion to the job
 escalate    when to stop and ask
