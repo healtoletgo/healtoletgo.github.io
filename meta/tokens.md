@@ -10,3 +10,5 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: flicker when gathering drops meet (fresh agent, library fix + test) | 81,284 | 61 | 592 s | complete; cause found (short strip pieces), not the suspected one |
 | 2026-12-06 | builder | Sonnet | Phylomorph: lit ink as a mound (continued; switched to prototype mode midway) | 99,648 | 74 | 203 s | prototype done; centre dot remains |
 | 2026-12-06 | orin | Opus | Review: prototype/production mode in briefs (context given inline, nothing read) | 10,946 | 0 | 4 s | minor concerns, all taken |
+| 2026-12-06 | builder | Sonnet | Phylomorph home grid: Plain row, no glow on parting, rainbow (prototype) | 57,175 | 15 | 90 s | done; 3 faults found on look |
+| 2026-12-06 | builder | Sonnet | Phylomorph home grid: 3 fixes (continued, prototype) | 62,772 (cumulative for the agent) | 20 | 143 s | partial; leaf glow faint |
