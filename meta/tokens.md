@@ -103,3 +103,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: sunrise and sunset with a horizon (fresh, pub, prototype) | 65,045 | 15 | 158 s | done |
 | 2026-12-06 | orin | Opus | Review: Colour choice + Growing (context inline) | 10,683 | 0 | 4 s | sound; word fixes taken |
 | 2026-12-06 | builder | Sonnet | Phylomorph: branch, Colour choice, Growing (fresh, pub, prototype) | 100,606 | 35 | 376 s | done; branch small, drop black |
+| 2026-12-06 | builder | Sonnet | Phylomorph: branch reaching in, gold drop (continued, pub, prototype) | 111,174 (cumulative) | 7 | 149 s | done |
