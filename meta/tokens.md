@@ -16,3 +16,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph grid: leaf parting as ink (3 rounds), shared light, breath (continued, prototype) | 104,460 (cumulative) | 7 (last round) | 60 s (last round) | done; breath not yet the library mover |
 | 2026-12-06 | builder | Sonnet | Phylomorph library: plain by default, scene + studies opt in (continued agent, prototype) | 128,569 (cumulative) | 26 | 562 s | done; night hill lines slightly fainter |
 | 2026-12-06 | builder | Sonnet | Phylomorph: least-work divide overload in verbs.ts + leaf veins (continued, prototype) | 122,997 (cumulative) | 19 | 223 s | partial; vein speckle mid-part |
+| 2026-12-06 | builder | Sonnet | Phylomorph: veins into blade + every animation on one breath (continued, prototype) | 136,178 (cumulative) | 29 | 347 s | done; edge spikes mid-part |
