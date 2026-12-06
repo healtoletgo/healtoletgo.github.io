@@ -81,3 +81,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: translucency four traits (fresh, wt-path, prototype; measured) | 71,897 | 31 | 627 s | partial; mesh thickness uniform |
 | 2026-12-06 | builder | Sonnet | Phylomorph: mesh thickness (continued, wt-path, prototype) | 92,554 (cumulative) | 17 | 309 s | done; palm dimmer |
 | 2026-12-06 | builder | Sonnet | Phylomorph: Transparent + Glossy rows (fresh, pub, prototype) | 49,612 | 13 | 98 s | done |
+| 2026-12-06 | builder | Sonnet | Phylomorph: hand gloss bug + physical translucency (fresh, wt-path, prototype; method named) | 82,599 | 44 | 529 s | done; leaf too dull backlit |
