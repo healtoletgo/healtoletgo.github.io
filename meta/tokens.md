@@ -41,3 +41,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | orin | Opus | Review: ambient light (context inline) | 10,896 | 0 | 5 s | small concerns, taken |
 | 2026-12-06 | builder | Sonnet | Phylomorph: hand upright, own view (continued, pub, prototype) | 113,711 (cumulative) | 11 | 122 s | done; ragged forearm edge |
 | 2026-12-06 | builder | Sonnet | Phylomorph: light only adds + ambient (continued, wt-stroke, prototype) | 115,451 (cumulative) | 17 | 165 s | partial; orb adds nothing on home |
+| 2026-12-06 | builder | Sonnet | Phylomorph phase 3b: Body card + hand strip (continued, pub, prototype) | 137,090 (cumulative) | 66 | 139 s | done; light weak |
