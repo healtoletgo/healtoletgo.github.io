@@ -101,3 +101,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: forward scattering (fresh, wt-fwd, production; method named) | 129,980 | 58 | 431 s | done; night + Below open |
 | 2026-12-06 | builder | Sonnet | Phylomorph: night light, Below glow, hand seam (fresh, wt-fwd, production) | 97,829 | 42 | 598 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph: sunrise and sunset with a horizon (fresh, pub, prototype) | 65,045 | 15 | 158 s | done |
+| 2026-12-06 | orin | Opus | Review: Colour choice + Growing (context inline) | (see notification) | 0 | short | sound; word fixes taken |
