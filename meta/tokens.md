@@ -37,3 +37,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: translucency default 0, then diagnosis of the rim (continued, wt-stroke, prototype) | 80,740 (cumulative) | 24 | 161 s | done; rim came from the against term |
 | 2026-12-06 | builder | Sonnet | Phylomorph: hand fills cell, relief, equal beads (continued, pub, prototype) | 100,831 (cumulative) | 16 | 143 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph: leaves drift with the breath (continued, wt-leaf, prototype) | 126,499 (cumulative) | 6 | 42 s | done; form card leaves not yet |
+| 2026-12-06 | builder | Sonnet | Phylomorph: against term (continued, wt-stroke, prototype) | 84,657 (cumulative) | 4 | 60 s | partial; side-away term remains, design question |
