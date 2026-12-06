@@ -24,3 +24,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: leaf parting mass + no pop (continued, prototype) | 67,281 (cumulative) | 30 | 241 s | done; small nubs on gather |
 | 2026-12-06 | builder | Sonnet | Phylomorph: light orbit through depth, then lit reverted (continued, prototype) | 78,342 (cumulative) | 17 | 119 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph: remove lit + orbit on every example (continued, own worktree, prototype) | 127,679 (cumulative) | 31 | 265 s | done; person flat at night, hill bands |
+| 2026-12-06 | builder | Sonnet | Phylomorph scene: skin coloured, hills one mound (continued, own worktree, prototype) | 137,117 (cumulative) | 7 | 63 s | done; faint bands near ground |
