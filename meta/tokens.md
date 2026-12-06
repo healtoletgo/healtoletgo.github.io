@@ -55,3 +55,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: ambient occlusion (fresh, wt-stroke, prototype) | 74,088 | 17 | 96 s | done; cross-section blocked (no original) |
 | 2026-12-06 | builder | Sonnet | Phylomorph: hand bead mass + lint (continued, pub, prototype; now lints itself) | 73,173 (cumulative) | 10 | 113 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph: folded cross-section (continued, wt-stroke, prototype) | 93,688 (cumulative) | 20 | 176 s | done; subtle |
+| 2026-12-06 | builder | Sonnet | Phylomorph: fold reads, veins grooved (continued, prototype) | 97,350 (cumulative) | 5 | 46 s | partial; clipping |
