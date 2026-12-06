@@ -27,3 +27,5 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph scene: skin coloured, hills one mound (continued, own worktree, prototype) | 137,117 (cumulative) | 7 | 63 s | done; faint bands near ground |
 | 2026-12-06 | builder | Sonnet | Phylomorph: leaf full size, drop holds leaf ink (continued, prototype) | 81,670 (cumulative) | 9 | 143 s | partial; drop huge, veins embossed, verbs.ts skipped |
 | 2026-12-06 | builder | Sonnet | Phylomorph: smooth orbit (continued, prototype) | 141,925 (cumulative) | 4 | 40 s | done |
+| 2026-12-06 | builder | Sonnet | Phylomorph: area divide, stable assignment (continued, prototype) | 92,652 (cumulative) | 15 | 283 s | partial; veins embossed, bead sizes differ |
+| 2026-12-06 | builder | Sonnet | Phylomorph: light only on matter (continued, prototype) | 152,913 (cumulative) | 11 | 90 s | done; scene lost sky glow, held |
