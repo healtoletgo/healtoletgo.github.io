@@ -59,3 +59,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: grooved veins, orb 0.6 (continued, prototype) | 100,985 (cumulative) | 10 | 101 s | done |
 | 2026-12-06 | Explore | (default) | Map the three render pipelines (very thorough) | 140,402 | 23 | 132 s | done; found the back/colour bug |
 | 2026-12-06 | orin | Opus | Review: form makes surfaces, matter renders (one read) | 15,962 | 1 | 8 s | concerns; taken but one |
+| 2026-12-06 | builder | Sonnet | Phylomorph rendering step 1 cleanups (fresh, wt-stroke, prototype) | 96,913 | 33 | 252 s | 5/6 done; hand regression found on review |
