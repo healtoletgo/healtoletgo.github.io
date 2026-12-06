@@ -83,4 +83,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: Transparent + Glossy rows (fresh, pub, prototype) | 49,612 | 13 | 98 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph: hand gloss bug + physical translucency (fresh, wt-path, prototype; method named) | 82,599 | 44 | 529 s | done; leaf too dull backlit |
 | 2026-12-06 | orin | Opus | Review: effect toggles (context inline) | 10,826 | 0 | 5 s | sound; fixes taken but two |
-| 2026-12-06 | builder | Sonnet | Phylomorph: leaf thin sheet, keyed on shape (continued, wt-path, prototype) | 93,982+ | - | - | done |
+| 2026-12-06 | builder | Sonnet | Phylomorph: leaf thin sheet, keyed on shape (continued, wt-path, prototype) | 97,887 (cumulative) | 25 | 220 s | done |
