@@ -17,3 +17,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph library: plain by default, scene + studies opt in (continued agent, prototype) | 128,569 (cumulative) | 26 | 562 s | done; night hill lines slightly fainter |
 | 2026-12-06 | builder | Sonnet | Phylomorph: least-work divide overload in verbs.ts + leaf veins (continued, prototype) | 122,997 (cumulative) | 19 | 223 s | partial; vein speckle mid-part |
 | 2026-12-06 | builder | Sonnet | Phylomorph: veins into blade + every animation on one breath (continued, prototype) | 136,178 (cumulative) | 29 | 347 s | done; edge spikes mid-part |
+| 2026-12-06 | builder | Sonnet | Phylomorph library: hard strokes shade as long mounds (fresh, own worktree, prototype) | 57,302 | 12 | 54 s | done |
