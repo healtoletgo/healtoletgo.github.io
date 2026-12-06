@@ -84,3 +84,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: hand gloss bug + physical translucency (fresh, wt-path, prototype; method named) | 82,599 | 44 | 529 s | done; leaf too dull backlit |
 | 2026-12-06 | orin | Opus | Review: effect toggles (context inline) | 10,826 | 0 | 5 s | sound; fixes taken but two |
 | 2026-12-06 | builder | Sonnet | Phylomorph: leaf thin sheet, keyed on shape (continued, wt-path, prototype) | 97,887 (cumulative) | 25 | 220 s | done |
+| 2026-12-06 | builder | Sonnet | Phylomorph: toggles over three scenes (fresh, pub, prototype) | 77,538 | 26 | 163 s | done; scenes small on desktop |
