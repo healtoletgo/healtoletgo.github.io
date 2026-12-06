@@ -87,3 +87,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: toggles over three scenes (fresh, pub, prototype) | 77,538 | 26 | 163 s | done; scenes small on desktop |
 | 2026-12-06 | builder | Sonnet | Phylomorph: real leaf, study venation, quilted blade (fresh, wt-leaf, prototype) | 84,739 | 24 | 241 s | done; specks remain |
 | 2026-12-06 | builder | Sonnet | Phylomorph: stray lines on the hand (fresh, wt-path, prototype) | 75,712 | 35 | 461 s | done; also most leaf specks |
+| 2026-12-06 | builder | Sonnet | Phylomorph: leaf quilting stronger (continued, wt-leaf, prototype) | 84,739+ | - | - | done |
