@@ -49,3 +49,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: pattern reshaped per orin, relief as term (continued, prototype) | 106,678 (cumulative) | 6 | 95 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph: back face rebuilt after lost reset + fixes (continued, wt-stroke, prototype) | 107,230 (cumulative) | 41 | 334 s | done; thickness weak; cost inflated by the lost work |
 | 2026-12-06 | builder | Sonnet | Phylomorph: parting over two breaths, leaf match (fresh, wt-leaf, prototype) | 49,047 | 11 | 64 s | done; diff 0 |
+| 2026-12-06 | builder | Sonnet | Phylomorph: first-person right hand (fresh, pub, prototype) | 75,909 | 54 | 423 s | partial; pose wrong, over budget (trial tuning) |
