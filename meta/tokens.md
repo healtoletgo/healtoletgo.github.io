@@ -76,3 +76,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: translucency under the sun (fresh, wt-path, prototype) | 66,049 | 31 | 468 s | done; side view weak |
 | 2026-12-06 | builder | Sonnet | Phylomorph: veins like real leaves (fresh, wt-leaf, prototype) | 62,050 | 31 | 527 s | partial; outlines, knobs |
 | 2026-12-06 | builder | Sonnet | Phylomorph: vein outline/knob causes (continued, wt-leaf) | 76,704 (cumulative) | 15 | 136 s | outline cause found; method redesigned |
+| 2026-12-06 | builder | Sonnet | Phylomorph: raised strokes as a relief layer (fresh, wt-leaf, prototype; method named) | 84,248 | 32 | 256 s | done |
