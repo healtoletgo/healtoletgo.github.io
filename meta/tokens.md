@@ -99,3 +99,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: Matter/Form/Light/Time/Background controls (fresh, pub, prototype) | 69,282 | 16 | 105 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph: backlit hand/leaf, thickness view (fresh, wt-trans, production) | 117,006 | 59 | 1199 s | done; patch + brightness missing |
 | 2026-12-06 | builder | Sonnet | Phylomorph: forward scattering (fresh, wt-fwd, production; method named) | 129,980 | 58 | 431 s | done; night + Below open |
+| 2026-12-06 | builder | Sonnet | Phylomorph: night light, Below glow, hand seam (fresh, wt-fwd, production) | 97,829 | 42 | 598 s | done |
