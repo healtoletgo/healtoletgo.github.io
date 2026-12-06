@@ -1,0 +1,12 @@
+# Token ledger
+
+What the harness reports for each finished agent, per [the working agreement](../working.html) section 9. One row per agent run.
+Continued runs (SendMessage) get their own row.
+
+| Date | Role | Model | Job | Tokens | Tool calls | Time | Outcome |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-06 | builder | Sonnet | Phylomorph home phase 1: page built from source, drop column + 6 swatches live (two runs: first cut off by account limit, then fixes) | 86,617 (second run; first not reported) | 14 (second run) | 95 s (second run) | complete; shaded drop still weak |
+| 2026-12-06 | builder | Sonnet | Phylomorph home phase 2: leaf column, ensō + leaf strips, ink + plant forms (continued agent) | 151,611 | 58 | 422 s | partial; shaded leaf needs cross-section normal; shaded drop still weak |
+| 2026-12-06 | builder | Sonnet | Phylomorph: flicker when gathering drops meet (fresh agent, library fix + test) | 81,284 | 61 | 592 s | complete; cause found (short strip pieces), not the suspected one |
+| 2026-12-06 | builder | Sonnet | Phylomorph: lit ink as a mound (continued; switched to prototype mode midway) | 99,648 | 74 | 203 s | prototype done; centre dot remains |
+| 2026-12-06 | orin | Opus | Review: prototype/production mode in briefs (context given inline, nothing read) | 10,946 | 0 | 4 s | minor concerns, all taken |

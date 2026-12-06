@@ -13,6 +13,7 @@
   h1 { font-weight:300; font-size:38px; line-height:1.15; margin:0 0 10px; }
   h2 { font-weight:400; font-size:24px; margin:48px 0 10px; }
   h2 .n { color:var(--gold); margin-right:10px; font-weight:300; }
+  h3 { font-weight:500; font-size:17px; margin:26px 0 6px; }
   p,li { color:var(--soft); } strong { color:var(--text); font-weight:600; } a { color:var(--gold); }
   code { font:14px/1.4 ui-monospace,Menlo,monospace; color:var(--text); background:rgba(236,231,219,.07); padding:1px 5px; border-radius:4px; }
   .lede { font-size:19px; font-style:italic; }
@@ -35,7 +36,7 @@
 <p class="meta"><a href="./">← Heal to Let Go</a></p>
 <h1>How the work is done</h1>
 <p class="lede">The conversation stays with one designer. The legwork goes to cheaper hands, under rules that keep the results as good and the tokens few.</p>
-<p class="meta">A working agreement, 2026-12-06, revised the same day after a fuller proposal (section 10). It applies to every Phylomorph session, and to any project that adopts it.</p>
+<p class="meta">A working agreement, 2026-12-06, revised the same day after a fuller proposal (section 10), and again to add the prototype and production modes (section 4). It applies to every Phylomorph session, and to any project that adopts it.</p>
 
 <h2><span class="n">1</span>The idea</h2>
 <p><strong>The aim:</strong> Shawn works with one coherent intelligence for the life of a project. He never manages agents, models, handoffs or recovery. The measure is good work per unit of resource, and quality comes first.</p>
@@ -79,7 +80,8 @@
 
 <h2><span class="n">4</span>The brief</h2>
 <p>Use only the fields that apply. A brief gives decisions as facts, not as reasoning to rebuild. It names where to look, and it lets the agent read further when it has a reason to.</p>
-<pre>goal        the outcome, in a sentence
+<pre>mode        prototype | production (below); the brief's own fields override it
+goal        the outcome, in a sentence
 intent      why it matters, where following the letter could miss the point
 decided     words, design sections, standing rules (port the look;
             every property on every thing)
@@ -89,6 +91,18 @@ acceptance  the check that proves it: a command, a picture, a diff
 budget      tool calls or minutes, in proportion to the job
 escalate    when to stop and ask
 return      the word cap and the shape below</pre>
+
+<h3>Mode: prototype or production</h3>
+<p>How much an agent proves before it hands back is set by one field, <code>mode</code>. Shawn swings it: <strong>prototype</strong> while exploring, to get something running and looked at fast; <strong>production</strong> when the work has to last. A session may name a default once; a brief's <code>mode</code> wins over it, and any field a brief states wins over the mode's defaults. There are two values only. Anything in between is a brief overriding a field, not a third mode.</p>
+<div class="scroll"><table>
+  <tr><th></th><th>prototype</th><th>production</th></tr>
+  <tr><td>Do</td><td>The least that makes the change run. Stop as soon as it does.</td><td>The change, finished: tests for it, cleanup, review.</td></tr>
+  <tr><td>Acceptance</td><td>A build, and one screenshot or one command showing the change took.</td><td>The <strong>full check</strong>: the check, tests for the change, and the look composite in every style by day and by night.</td></tr>
+  <tr><td>Skip</td><td>New tests, the check, lint-driven refactors, multi-moment or multi-style composites.</td><td>Nothing.</td></tr>
+  <tr><td>Budget</td><td>About 15 tool calls.</td><td>In proportion to the job.</td></tr>
+  <tr><td>Return</td><td>Under 80 words: what changed, the picture's path, what is broken.</td><td>Under 200 words, the full shape below.</td></tr>
+</table></div>
+<p><strong>The check</strong> is the project's fast automatic check (<code>npm run check</code> in Phylomorph, about 8 seconds). In prototype mode the designer runs it once before pushing, so main stays green. <strong>Promoting</strong> prototype work means a new brief with <code>mode: production</code> for the same change. The mode is never flipped in place.</p>
 
 <h2><span class="n">5</span>What comes back</h2>
 <pre>status      complete | partial | blocked
@@ -107,8 +121,8 @@ remaining   what is left</pre>
 <div class="scroll"><table>
   <tr><th>Gate</th><th>What it takes</th></tr>
   <tr><td>Concept</td><td>orin reviews anything that adds a word, kind, form, verb or file kind, given the design without the reasoning behind it. The designer resolves each finding and records any lasting disagreement on the design page.</td></tr>
-  <tr><td>Implementation</td><td>Tests and review in proportion to the change, checked against the design and the acceptance line.</td></tr>
-  <tr><td>Look</td><td>Port the original, never approximate it. One composite image shows every style, by day and by night, with full-resolution crops where it matters. The designer looks at the worst cell. Builders bring pictures and numbers. Whether it is right is the designer's call.</td></tr>
+  <tr><td>Implementation</td><td>By mode. Prototype: the change runs, and the designer runs the check before pushing. Production: the full check, and review against the design and the acceptance line.</td></tr>
+  <tr><td>Look</td><td>Production only; a prototype is looked at once, by the designer. Port the original, never approximate it. One composite image shows every style, by day and by night, with full-resolution crops where it matters. The designer looks at the worst cell. Builders bring pictures and numbers. Whether it is right is the designer's call.</td></tr>
   <tr><td>Publication</td><td>The designer approves a specific commit, after looking, and says what wasn't seen. A script publishes exactly that commit and checks the public bytes.</td></tr>
 </table></div>
 <p><strong>Efficiency never overrides quality.</strong></p>
