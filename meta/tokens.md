@@ -14,3 +14,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph home grid: 3 fixes (continued, prototype) | 62,772 (cumulative for the agent) | 20 | 143 s | partial; leaf glow faint |
 | 2026-12-06 | builder | Sonnet | Phylomorph grid: only the named effect per cell (continued, prototype) | 68,321 (cumulative) | 4 | 26 s | partial; leaf parting still a blob |
 | 2026-12-06 | builder | Sonnet | Phylomorph grid: leaf parting as ink (3 rounds), shared light, breath (continued, prototype) | 104,460 (cumulative) | 7 (last round) | 60 s (last round) | done; breath not yet the library mover |
+| 2026-12-06 | builder | Sonnet | Phylomorph library: plain by default, scene + studies opt in (continued agent, prototype) | 128,569 (cumulative) | 26 | 562 s | done; night hill lines slightly fainter |
