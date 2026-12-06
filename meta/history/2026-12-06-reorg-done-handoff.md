@@ -35,7 +35,7 @@
 
 ## Open
 
-- phylomorph.healtoletgo.com's HTTPS certificate was still being issued at the time of writing. When it is, turn on
-  forced HTTPS: `gh api -X PUT repos/healtoletgo/phylomorph/pages -F https_enforced=true`.
+- phylomorph.healtoletgo.com has its certificate (until 2027-03-06, renewed by GitHub) and forces HTTPS.
+- Bell & Silence keeps about 18 old local branches (boxes, chapters, ux and others), not yet checked or pruned.
 - Phylomorph's own design state and order of work: `~/projects/phylomorph/meta/history/2026-12-06-05-52-phylomorph-matter-and-form-handoff.md`
   and `docs/phylomorph/HANDOFF.md`.
