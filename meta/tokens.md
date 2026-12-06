@@ -51,3 +51,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: parting over two breaths, leaf match (fresh, wt-leaf, prototype) | 49,047 | 11 | 64 s | done; diff 0 |
 | 2026-12-06 | builder | Sonnet | Phylomorph: first-person right hand (fresh, pub, prototype) | 75,909 | 54 | 423 s | partial; pose wrong, over budget (trial tuning) |
 | 2026-12-06 | builder | Sonnet | Phylomorph: hand pose retry (continued, pub) | 86,881 (cumulative) | 69 (cumulative) | 629 s (cumulative) | blocked on bone axes; approach replaced |
+| 2026-12-06 | builder | Sonnet | Phylomorph: hand from the body own eyes (fresh, pub, prototype; method named in brief) | 65,339 | 19 | 170 s | done; diff 0 |
