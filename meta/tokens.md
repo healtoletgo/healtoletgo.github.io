@@ -63,3 +63,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: crumpled hand bisect + occlusion own-slope rule (continued, prototype) | 123,895 (cumulative) | 42 | 399 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph rendering step 2: one path (fresh, wt-path, production) | 108,391 | 53 | 1039 s | done; kind branches 7 to 2 |
 | 2026-12-06 | builder | Sonnet | Phylomorph: orbiting light becomes a distant sun (fresh, pub, prototype) | 53,970 | 16 | 99 s | done; disc centre mark |
+| 2026-12-06 | builder | Sonnet | Phylomorph: ambient dome + occlusion (fresh, wt-path, prototype) | 93,759 | 43 | 486 s | partial; outline artefacts, not shipped |
