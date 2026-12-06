@@ -91,3 +91,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: subsurface scattering (fresh, wt-path, prototype; method named) | 131,265 | 59 | 696 s | done; mild; backlit garish |
 | 2026-12-06 | builder | Sonnet | Phylomorph: backlit colour without neon (continued, wt-path, prototype) | 162,314 (cumulative) | 21 | 266 s | done; backlit too dark |
 | 2026-12-06 | builder | Sonnet | Phylomorph: fingers curl with breath (fresh, pub, prototype) | 50,345 | 19 | 75 s | done |
+| 2026-12-06 | builder | Sonnet | Phylomorph: translucency as light in the volume (fresh, wt-trans, production; refs) | 187,196 | 67 | 1053 s | done; weak direction |
