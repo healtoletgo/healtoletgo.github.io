@@ -47,3 +47,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: pattern prototype (continued, prototype) | 90,155 (cumulative) | 12 | 97 s | done; colour axis only, no mask |
 | 2026-12-06 | orin | Opus | Review: pattern term shape (context inline) | 10,956 | 0 | 5 s | drifting; fixes taken |
 | 2026-12-06 | builder | Sonnet | Phylomorph: pattern reshaped per orin, relief as term (continued, prototype) | 106,678 (cumulative) | 6 | 95 s | done |
+| 2026-12-06 | builder | Sonnet | Phylomorph: back face rebuilt after lost reset + fixes (continued, wt-stroke, prototype) | 107,230 (cumulative) | 41 | 334 s | done; thickness weak; cost inflated by the lost work |
