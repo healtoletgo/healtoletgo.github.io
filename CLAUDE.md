@@ -10,8 +10,8 @@ healtoletgo.com. Work here reaches out to the sibling projects in ~/projects:
 | bellandsilence (was bellsynth) | healtoletgo/bell-and-silence | bell.healtoletgo.com |
 | phylomorph, split out of bellsynth | healtoletgo/phylomorph | phylomorph.healtoletgo.com |
 
-**Start here:** the latest file in `meta/history/`. Today that is `2026-12-06-reorg-handoff.md`: the reorganization in
-progress, with the state of every repo.
+**Start here:** the latest file in `meta/history/`. Today that is `2026-12-06-reorg-done-handoff.md`: the reorganization, done, with
+the state of every repo.
 
 **How we work:** https://healtoletgo.com/working.html.
 - Opus designs, decides and judges. Sonnet builders do the work, Haiku runners do mechanical jobs, and orin (on Opus) does
