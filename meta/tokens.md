@@ -97,3 +97,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | orin | Opus | Review: light/time/background controls (context inline) | 10,831 | 0 | 4 s | drifting; fixes taken |
 | 2026-12-06 | builder | Sonnet | Phylomorph: light board + translucency tuning (fresh, wt-trans, production) | 132,170 | 56 | 864 s | done; hand/leaf weak |
 | 2026-12-06 | builder | Sonnet | Phylomorph: Matter/Form/Light/Time/Background controls (fresh, pub, prototype) | 69,282 | 16 | 105 s | done |
+| 2026-12-06 | builder | Sonnet | Phylomorph: backlit hand/leaf, thickness view (fresh, wt-trans, production) | 117,006 | 59 | 1199 s | done; patch + brightness missing |
