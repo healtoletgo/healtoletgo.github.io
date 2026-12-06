@@ -53,3 +53,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: hand pose retry (continued, pub) | 86,881 (cumulative) | 69 (cumulative) | 629 s (cumulative) | blocked on bone axes; approach replaced |
 | 2026-12-06 | builder | Sonnet | Phylomorph: hand from the body own eyes (fresh, pub, prototype; method named in brief) | 65,339 | 19 | 170 s | done; diff 0 |
 | 2026-12-06 | builder | Sonnet | Phylomorph: ambient occlusion (fresh, wt-stroke, prototype) | 74,088 | 17 | 96 s | done; cross-section blocked (no original) |
+| 2026-12-06 | builder | Sonnet | Phylomorph: hand bead mass + lint (continued, pub, prototype; now lints itself) | 73,173 (cumulative) | 10 | 113 s | done |
