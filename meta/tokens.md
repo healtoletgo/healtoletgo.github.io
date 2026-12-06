@@ -66,3 +66,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: ambient dome + occlusion (fresh, wt-path, prototype) | 93,759 | 43 | 486 s | partial; outline artefacts, not shipped |
 | 2026-12-06 | builder | Sonnet | Phylomorph: per-vertex mesh occlusion (continued, wt-path, prototype) | 119,830 (cumulative) | 61 | 644 s | partial; word clash, leaf specks |
 | 2026-12-06 | builder | Sonnet | Phylomorph: occlusion rename + leaf specks (continued, wt-path, prototype) | 131,637 (cumulative) | 74 (cumulative) | 828 s (cumulative) | done; specks on midrib |
+| 2026-12-06 | builder | Sonnet | Phylomorph: peak at surface colour, exposure 0.85 (fresh, wt-path, prototype) | 56,512 | 16 | 138 s | done |
