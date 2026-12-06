@@ -80,3 +80,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: port the study light-through (fresh, wt-path, prototype; port the look) | 68,662 | 24 | 211 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph: translucency four traits (fresh, wt-path, prototype; measured) | 71,897 | 31 | 627 s | partial; mesh thickness uniform |
 | 2026-12-06 | builder | Sonnet | Phylomorph: mesh thickness (continued, wt-path, prototype) | 92,554 (cumulative) | 17 | 309 s | done; palm dimmer |
+| 2026-12-06 | builder | Sonnet | Phylomorph: Transparent + Glossy rows (fresh, pub, prototype) | 49,612 | 13 | 98 s | done |
