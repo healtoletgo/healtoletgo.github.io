@@ -20,3 +20,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph library: hard strokes shade as long mounds (fresh, own worktree, prototype) | 57,302 | 12 | 54 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph grid: edge spikes + shaded leaf live (continued, prototype) | 145,315 (cumulative) | 45 | 481 s | done; veins vanished (crossfade) found on review |
 | 2026-12-06 | builder | Sonnet | Phylomorph: translucency 1 whole body + light ellipse (continued, own worktree, prototype) | 62,269 (cumulative) | 6 | 37 s | done |
+| 2026-12-06 | builder | Sonnet | Phylomorph: veins keep their ink in the parting (fresh, pub worktree, per-drop colour in library) | 57,344 | 21 | 124 s | partial; beads too big, pop, spikes |
