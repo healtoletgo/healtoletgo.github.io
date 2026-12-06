@@ -1,0 +1,22 @@
+# Heal to Let Go: home
+
+This is the home working directory for Shawn's projects. The repo is healtoletgo/healtoletgo.github.io, served at
+healtoletgo.com. Work here reaches out to the sibling projects in ~/projects:
+
+| Project | Repo | Served at |
+| --- | --- | --- |
+| this site | healtoletgo/healtoletgo.github.io | healtoletgo.com |
+| dharmatiles | healtoletgo/dharmatiles | dharmatiles.healtoletgo.com |
+| bellsynth, to become bellandsilence | healtoletgo/bell-and-silence | bell.healtoletgo.com |
+| phylomorph, to be split out of bellsynth | not yet created | healtoletgo.com/phylomorph/ |
+
+**Start here:** the latest file in `meta/history/`. Today that is `2026-12-06-reorg-handoff.md`: the reorganization in
+progress, with the state of every repo.
+
+**How we work:** https://healtoletgo.com/phylomorph/working.html.
+- Opus designs, decides and judges. Sonnet builders do the work, Haiku runners do mechanical jobs, and orin (on Opus) does
+  design review. No Fable.
+- Briefs are small in both directions.
+- Publish small changes often.
+
+Everything committed to this repo is served publicly by GitHub Pages. Keep secrets and private notes out of it.
