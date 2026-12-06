@@ -78,3 +78,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: vein outline/knob causes (continued, wt-leaf) | 76,704 (cumulative) | 15 | 136 s | outline cause found; method redesigned |
 | 2026-12-06 | builder | Sonnet | Phylomorph: raised strokes as a relief layer (fresh, wt-leaf, prototype; method named) | 84,248 | 32 | 256 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph: port the study light-through (fresh, wt-path, prototype; port the look) | 68,662 | 24 | 211 s | done |
+| 2026-12-06 | builder | Sonnet | Phylomorph: translucency four traits (fresh, wt-path, prototype; measured) | 71,897 | 31 | 627 s | partial; mesh thickness uniform |
