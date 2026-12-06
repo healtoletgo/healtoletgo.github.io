@@ -34,3 +34,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: orb light + premultiplied fix + haze row (fresh, own worktree, prototype) | 53,543 | 20 | 86 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph phase 3a: hand column (fresh, pub worktree, prototype) | 76,982 | 27 | 170 s | done; small, uneven beads |
 | 2026-12-06 | builder | Sonnet | Phylomorph: see-through veins on loosening (continued, wt-leaf, prototype) | 121,755 (cumulative) | 18 | 144 s | done; rest diff 0 at 4 lights |
+| 2026-12-06 | builder | Sonnet | Phylomorph: translucency default 0 (continued, wt-stroke, prototype) | 0 reported | - | - | partial; edge light has another source |
