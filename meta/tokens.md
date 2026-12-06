@@ -74,3 +74,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: raised veins (fresh, wt-leaf, prototype) | 86,425 | 32 | 264 s | done; beads at joints |
 | 2026-12-06 | builder | Sonnet | Phylomorph: glow tuning (continued, prototype) | 81,022 (cumulative) | 9 | 156 s | stopped: blur proxy circles; folded into step 3 |
 | 2026-12-06 | builder | Sonnet | Phylomorph: translucency under the sun (fresh, wt-path, prototype) | 66,049 | 31 | 468 s | done; side view weak |
+| 2026-12-06 | builder | Sonnet | Phylomorph: veins like real leaves (fresh, wt-leaf, prototype) | 62,050 | 31 | 527 s | partial; outlines, knobs |
