@@ -1,7 +1,7 @@
 # Token ledger
 
 What the harness reports for each finished agent, per [the working agreement](../working.html) section 9. One row per agent run.
-Continued runs (SendMessage) get their own row.
+Continued runs (SendMessage) get their own row, recording the increase over the last row (from 2026-12-07 late; earlier continued rows are running totals). One row per session for the main thread, and a weekly total.
 
 | Date | Role | Model | Job | Tokens | Tool calls | Time | Outcome |
 | --- | --- | --- | --- | --- | --- | --- | --- |
