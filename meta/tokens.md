@@ -186,3 +186,15 @@ Continued runs (SendMessage) get their own row, recording the increase over the 
 | 2026-12-07 | builder | Sonnet | Phylomorph: diagnose Land tree vs originals (fresh, wt-fwd) | 92,692 | 40 | 265 s | Land draws a substitute; port leaf() and bough |
 | 2026-12-07 | builder | Sonnet | Phylomorph: drops projected on GPU, production (fresh, wt-land) | 233,992 | 107 | 1437 s | partial; uncommitted; gate blocked by machine load |
 | 2026-12-07 | builder | Sonnet | Phylomorph: launched browsers always die with their script (fresh, wt-cam) | 53,048 | 10 | 89 s | shipped 856ac64 |
+| 2026-12-07 | reviewer | orin (Opus) | Phylomorph: compass and tilt readout | 18,506 | 5 | 15 s | approve with changes |
+| 2026-12-07 | builder | Sonnet | Phylomorph: compass and tilt readout (fresh, wt-ui) | 60,260 | 16 | 108 s | shipped a1b5ecb |
+| 2026-12-07 | builder | Sonnet | Phylomorph: About holds Diagnostics (fresh, wt-cam) | 46,901 | 11 | 73 s | shipped 71f2ba0 |
+| 2026-12-07 | builder | Sonnet | Phylomorph: terrain phase A, height field and numberOf (fresh, wt-fwd) | 101,000 | 29 | 408 s | shipped 10e9ba9; phase B waits |
+| 2026-12-07 | builder | Sonnet | Phylomorph: GPU drops, steps 1+2 shipped (fresh, wt-land) | 78,927 | 57 | 661 s | shipped 8d1e35b; ink-light gate broken on main |
+| 2026-12-07 | builder | Sonnet | Phylomorph: weather and clouds design 15 (fresh, wt-sky) | 130,798 | 47 | 687 s | shipped 8a9f21b |
+| 2026-12-07 | builder | Sonnet | Phylomorph: the moon design 14 (fresh, wt-moon) | 208,005 | 73 | 813 s | shipped 4b81bf4 |
+| 2026-12-07 | builder | Sonnet | Phylomorph: terrain phase B and World (fresh, wt-fwd) | 135,056 | 57 | 485 s | shipped f92d21a (merge markers) + 32c8164 fix |
+| 2026-12-07 | builder | Sonnet | Phylomorph: compass and tilt buttons (fresh, wt-ui) | 68,557 | 22 | 259 s | shipped 5b255e6 |
+| 2026-12-07 | builder | Sonnet | Phylomorph: sunset colour hunt (fresh, wt-cam) | 73,076 | 34 | 377 s | shipped 359fb9d; desktop no regression without clouds |
+| 2026-12-07 | builder | Sonnet | Phylomorph: tree port from the originals (fresh, wt-land) | 166,566 | 73 | 818 s | uncommitted; cost 3x |
+| 2026-12-07 | builder | Sonnet | Phylomorph: clouds lit per point, afterglow (fresh, wt-sky) | 79,484 | 39 | 463 s | shipped d1f3380 |
