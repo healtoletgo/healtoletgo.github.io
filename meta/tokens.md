@@ -150,3 +150,4 @@ Continued runs (SendMessage) get their own row, recording the increase over the 
 | 2026-12-07 | builder | Sonnet | Phylomorph: air scattering sky and stars (fresh, wt-land, prototype) | 119,064 | 27 | 294 s | partial: eye good, overview wrong |
 | 2026-12-07 | builder | Sonnet | Phylomorph: air units fix (fresh, wt-land, prototype) | 91,666 | 30 | 225 s | partial: units fixed; mountains pre-hazed, stars |
 | 2026-12-07 | builder | Sonnet | Phylomorph: air mountain colours + stars (continued; increase only) | 6,331 | 4 | 41 s | partial: haze still strong |
+| 2026-12-07 | designer | Opus | Main thread, session 400430da (2026-12-06 to 07, to this point; from the session log via healtoletgo-ac) | 407M cache read, 1.66M cache write, 637k output | 1,022 turns | about 2 days | 2 compactions |
