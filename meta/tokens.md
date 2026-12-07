@@ -219,3 +219,15 @@ Continued runs (SendMessage) get their own row, recording the increase over the 
 | 2026-12-07 | builder | Sonnet | Phylomorph: render scale in motion (fresh, wt-gpu) | 55,917 | 19 | 482 s | shipped 077710d; phone 35-46 ms |
 | 2026-12-07 | builder | Sonnet | Phylomorph: clouds draw; box shadow (fresh, wt-sea) | 80,158 | 43 | 330 s | shipped 7c4e5e4, ec8d8de; box not found |
 | 2026-12-07 | builder | Sonnet | Phylomorph: CPU profile, breath held back (fresh, wt-cpu) | 88,859 | 43 | 1,668 s | in ec8d8de; sun change 148 -> 25 ms CPU; over budget 3x |
+| 2026-12-07 | builder | Sonnet | Phylomorph: tree sway on the GPU, WebKit fix (fresh + resumed, wt-cpu) | 102,308 | 33 | 484 s | shipped b086eaf |
+| 2026-12-07 | orin | Opus | Phylomorph: review Wind/Bend words | 16,303 | 1 | 8 s | keep; Bend -> Sway |
+| 2026-12-07 | runner | Haiku | Phylomorph: rename Bend to Sway (wt-look) | 53,656 | 9 | 84 s | shipped ed61f44 |
+| 2026-12-07 | builder | Sonnet | Phylomorph: grass round 1 + 2, vanish check (wt-gpu) | 231,439 | 95 | 925 s | shipped e4cf7b4, c087f71, 25cd26c |
+| 2026-12-07 | builder | Sonnet | Phylomorph: sunset rounds 1-3 (wt-sea, wt-cpu) | 261,389 | 122 | 930 s | shipped dcd27aa, cad2578, 9942818 |
+| 2026-12-07 | builder | Sonnet | Phylomorph: ridge shadow on GPU (wt-sea) | 59,328 | 19 | 387 s | shipped c2cecb6 |
+| 2026-12-07 | builder | Sonnet | Phylomorph: no re-layout on sun/turn (wt-sea) | 85,415 | 45 | 994 s | shipped 6c85af2; sun step 153 -> 0.5 ms |
+| 2026-12-07 | builder | Sonnet | Phylomorph: stars, missing ground (wt-cpu) | 167,438 | 76 | 556 s | shipped 762d5ad, c326974 |
+| 2026-12-07 | builder | Sonnet | Phylomorph: phone dock, blotches, edges (wt-look) | 231,486 | 96 | 593 s | shipped a02dc5d, 138b8c4; edges failed |
+| 2026-12-07 | critic | Sonnet | Phylomorph: critiques 3 and 4 | 125,796 | 34 | 149 s | findings in backlog |
+| 2026-12-07 | builder | Sonnet | Phylomorph: sheen (failed), clouds 1-4, grass sway (wt-gpu, wt-cpu) | 361,734 | 120 | 1,573 s | shipped 949f2fa, 3793063, 16717e6, 92c0583, 06e42b1 |
+| 2026-12-07 | builder | Sonnet | Phylomorph: phone GPU, cost tool, fill, night, fringes | 330,507 | 93 | 1,051 s | shipped 8b3f02b, 7764108, d43081a, 0507ec8, 97b6132 |
