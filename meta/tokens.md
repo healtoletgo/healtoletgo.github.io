@@ -152,3 +152,8 @@ Continued runs (SendMessage) get their own row, recording the increase over the 
 | 2026-12-07 | builder | Sonnet | Phylomorph: air mountain colours + stars (continued; increase only) | 6,331 | 4 | 41 s | partial: haze still strong |
 | 2026-12-07 | designer | Opus | Main thread, session 400430da (2026-12-06 to 07, to this point; from the session log via healtoletgo-ac) | 407M cache read, 1.66M cache write, 637k output | 1,022 turns | about 2 days | 2 compactions |
 | 2026-12-07 | builder | Sonnet | Phylomorph: air in Earth geometry from the eye (fresh, wt-land, prototype) | 85,055 | 23 | 287 s | partial: sane sky; mountains too pale |
+| 2026-12-07 | reviewer | Fable | Phylomorph: air foundation second opinion (brief only, no tools) | 43,495 | 1 | 81 s | sun as direction; compress is the overview's lens |
+| 2026-12-07 | reviewer | Opus | Phylomorph: air design v1 adversarial round 1 | 56,859 | 6 | 151 s | flaw: sunset over the sea; no water |
+| 2026-12-07 | reviewer | Opus | Phylomorph: air design v2 adversarial round 2 | 55,656 | 5 | 121 s | flaw: drops and ink shading not covered |
+| 2026-12-07 | reviewer | Opus | Phylomorph: air design v3 adversarial round 3 | 58,725 | 4 | 148 s | significant gaps; foundation holds |
+| 2026-12-07 | reviewer | Fable | Phylomorph: air design v4 final round (brief only) | 44,860 | 1 | 93 s | sound, minor notes |
