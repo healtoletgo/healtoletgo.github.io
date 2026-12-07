@@ -114,3 +114,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: sunlight in space, the moon, two-breath orbit (fresh, pub, prototype) | 69,574 | 23 | 258 s | done |
 | 2026-12-06 | orin | Opus | Phylomorph: review design 11 Land | 19,466 | 3 | 11 s | approve with changes |
 | 2026-12-06 | builder | Sonnet | Phylomorph: sun orbits the land, great circle (fresh, pub, prototype; picture failed) | 97,897 | 45 | 570 s | done |
+| 2026-12-06 | builder | Sonnet | Phylomorph: hand bands and edge (fresh, wt-hand, prototype) | 79,182 | 41 | 503 s | done |
