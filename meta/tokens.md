@@ -112,3 +112,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | orin | Opus | Review: Background/Light for land vs space (context inline) | 10,882 | 0 | 5 s | accreting; fixes taken |
 | 2026-12-06 | builder | Sonnet | Phylomorph: Background/Light land vs space (fresh, pub, prototype) | 73,277 | 28 | 370 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph: sunlight in space, the moon, two-breath orbit (fresh, pub, prototype) | 69,574 | 23 | 258 s | done |
+| 2026-12-06 | orin | Opus | Phylomorph: review design 11 Land | 19,466 | 3 | 11 s | approve with changes |
