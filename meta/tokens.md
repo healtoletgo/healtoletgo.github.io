@@ -203,3 +203,7 @@ Continued runs (SendMessage) get their own row, recording the increase over the 
 | 2026-12-07 | builder | Sonnet | Phylomorph: look gates draw again; sampler unit clash (fresh, wt-cam) | 86,410 | 55 | 362 s | shipped 9a3e2d2 |
 | 2026-12-07 | builder | Sonnet | Phylomorph: coast from the land, more mountains (fresh, wt-fwd) | 70,388 | 38 | 397 s | shipped 3f33df0 |
 | 2026-12-07 | builder | Sonnet | Phylomorph: leaves bigger, glossy, not glowing (fresh, wt-land) | 69,543 | 29 | 547 s | shipped 757264f |
+| 2026-12-07 | builder | Sonnet | Phylomorph: weather round 2, shadows (fresh, wt-sky) | 119,509 | 67 | 765 s | shipped bb62e76 |
+| 2026-12-07 | builder | Sonnet | Phylomorph: lens on the longer side (fresh, wt-sky) | 46,538 | 12 | 127 s | shipped 421f8e9 |
+| 2026-12-07 | builder | Sonnet | Phylomorph: terrain round 3, range looms (fresh, wt-fwd) | 80,270 | 33 | 229 s | shipped e890d61; dash fix in gl.ts denied |
+| 2026-12-07 | designer | Opus (main thread) | Phylomorph: Land session (light, UI, iPhone, terrain, moon, weather, tree) | session est. $60.64 | | API 3h45m, wall 4h32m | week 8% used; builders 39% of 24h usage |
