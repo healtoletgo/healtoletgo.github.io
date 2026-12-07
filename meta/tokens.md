@@ -207,3 +207,4 @@ Continued runs (SendMessage) get their own row, recording the increase over the 
 | 2026-12-07 | builder | Sonnet | Phylomorph: lens on the longer side (fresh, wt-sky) | 46,538 | 12 | 127 s | shipped 421f8e9 |
 | 2026-12-07 | builder | Sonnet | Phylomorph: terrain round 3, range looms (fresh, wt-fwd) | 80,270 | 33 | 229 s | shipped e890d61; dash fix in gl.ts denied |
 | 2026-12-07 | designer | Opus (main thread) | Phylomorph: Land session (light, UI, iPhone, terrain, moon, weather, tree) | session est. $60.64 | | API 3h45m, wall 4h32m | week 8% used; builders 39% of 24h usage |
+| 2026-12-07 | builder | Sonnet | Phylomorph: ground one-sided, no dashes (fresh, wt-fwd) | (see log) | | | shipped b8c8b3d |
