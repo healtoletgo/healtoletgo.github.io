@@ -132,3 +132,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: sea and coast (fresh, wt-land, prototype) | 79,392 | 31 | 837 s | done |
 | 2026-12-07 | builder | Sonnet | Phylomorph: sea glitter, view ray, turns in step, rim colour (fresh, wt-land, prototype) | 101,794 | 45 | 680 s | done |
 | 2026-12-07 | builder | Sonnet | Phylomorph: sea ripple spokes (fresh, wt-land, prototype) | 47,878 | 9 | 86 s | done |
+| 2026-12-07 | builder | Sonnet | Phylomorph: sun orbit beyond rim, in front when near (fresh, wt-land, prototype) | 46,025 | 16 | 496 s | partial (no pictures) |
