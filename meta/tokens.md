@@ -121,3 +121,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: land round 4 + eye view (continued, wt-land, prototype) | 113,207 | 40 | 688 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph: land round 5, rings and mountains (fresh, wt-land, prototype) | 61,376 | 14 | 202 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph: land compression slider (fresh, wt-land, prototype) | 72,579 | 19 | 161 s | done |
+| 2026-12-06 | builder | Sonnet | Phylomorph: land near ground + ink facts (fresh, wt-land, prototype) | 63,995 | 12 | 99 s | done |
