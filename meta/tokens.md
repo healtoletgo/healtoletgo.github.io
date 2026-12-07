@@ -198,3 +198,8 @@ Continued runs (SendMessage) get their own row, recording the increase over the 
 | 2026-12-07 | builder | Sonnet | Phylomorph: sunset colour hunt (fresh, wt-cam) | 73,076 | 34 | 377 s | shipped 359fb9d; desktop no regression without clouds |
 | 2026-12-07 | builder | Sonnet | Phylomorph: tree port from the originals (fresh, wt-land) | 166,566 | 73 | 818 s | uncommitted; cost 3x |
 | 2026-12-07 | builder | Sonnet | Phylomorph: clouds lit per point, afterglow (fresh, wt-sky) | 79,484 | 39 | 463 s | shipped d1f3380 |
+| 2026-12-07 | builder | Sonnet | Phylomorph: tree port round 2 (fresh, wt-land) | 114,949 | 77 | 710 s | shipped c1d163d; +11% CPU |
+| 2026-12-07 | builder | Sonnet | Phylomorph: bar fits on a phone (fresh, wt-ui) | 47,271 | 17 | 232 s | shipped 5232660 |
+| 2026-12-07 | builder | Sonnet | Phylomorph: look gates draw again; sampler unit clash (fresh, wt-cam) | 86,410 | 55 | 362 s | shipped 9a3e2d2 |
+| 2026-12-07 | builder | Sonnet | Phylomorph: coast from the land, more mountains (fresh, wt-fwd) | 70,388 | 38 | 397 s | shipped 3f33df0 |
+| 2026-12-07 | builder | Sonnet | Phylomorph: leaves bigger, glossy, not glowing (fresh, wt-land) | 69,543 | 29 | 547 s | shipped 757264f |
