@@ -136,7 +136,11 @@ remaining   what is left</pre>
   <tr><td>Rebuilding to check one word</td><td>Grep the built output.</td></tr>
   <tr><td>Retrying a failing command</td><td>Read the error once and fix the cause.</td></tr>
   <tr><td>Long replies to Shawn</td><td>Say what changed and give the link. Ask only the decisions that are his.</td></tr>
-  <tr><td>Continuing a builder whose history has grown long</td><td>Start a fresh one with a tight brief. The ledger shows fresh builders cheapest (about 50 to 75k tokens); continued ones pass 100k.</td></tr>
+  <tr><td>Continuing a builder</td><td>Start a fresh one with a tight brief; continue one only for a one-line follow-up. The ledger (6–7 Dec 2026, 117 builder runs) shows fresh builders averaging 82k tokens and continued ones 105k.</td></tr>
+  <tr><td>A builder for an edit of a few lines</td><td>The designer makes it, when it already holds the context: a few calls instead of a 50k cold start.</td></tr>
+  <tr><td>Reporting pictures unopened</td><td>The builder opens every picture it reports and checks it against the two or three things the brief names to look for. Looking costs a few thousand tokens; a re-run after publishing costs 50 to 100k.</td></tr>
+  <tr><td>Hand-driving a browser for a picture</td><td>The project's one picture command (<code>npm run shot</code> in Phylomorph), with a hard timeout. Headless Chrome hangs on WebGL pages, and builders lost 10 to 20k each working around it.</td></tr>
+  <tr><td>Reading a big source file to find a place</td><td>The project's CLAUDE.md maps the files and gives line ranges for the big ones; briefs name the range.</td></tr>
   <tr><td>Briefing a hard look as an outcome ("make it natural")</td><td>Name the method ("pose it from the body's own eyes"). Unnamed, builders tune by trial, render after render.</td></tr>
   <tr><td>Publishing by a retyped command chain</td><td>One script that rebases, builds, checks and pushes, and stops at the first failure with the work saved.</td></tr>
 </table></div>
@@ -157,7 +161,7 @@ remaining   what is left</pre>
 <ul>
   <li><strong>Agent definitions with the model fixed:</strong> <code>.claude/agents/builder.md</code> (Sonnet) and <code>runner.md</code> (Haiku), with the brief and return contract in their instructions. orin runs on Opus.</li>
   <li><strong>The same agreement for Codex:</strong> <code>AGENTS.md</code> at the root points Codex at this page, the design pages and the latest handoff, so switching tools doesn't lose the project.</li>
-  <li><strong>A ledger</strong> (<code>meta/tokens.md</code>) of what the harness actually reports for each agent (tokens, tool calls, time), with its role, model, job and outcome. The belief that reading and cold starts dominate the cost is a hypothesis until the ledger shows it.</li>
+  <li><strong>A ledger</strong> (<code>meta/tokens.md</code>) of what the harness actually reports for each agent (tokens, tool calls, time), with its role, model, job and outcome. The belief that reading and cold starts dominate the cost is a hypothesis until the ledger shows it. The designer's own use goes in it too: at the end of each session, one row from <code>/usage</code>, since the main thread is likely the largest single cost and is otherwise unseen.</li>
   <li><strong>Scripts for the repeated checks:</strong> the reference rig's composite, transcript extraction, publish-and-verify. Instructions are for judgment. Software is for anything objectively checkable. The bookkeeping must stay cheaper than what it saves.</li>
 </ul>
 
