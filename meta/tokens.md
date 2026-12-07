@@ -231,3 +231,9 @@ Continued runs (SendMessage) get their own row, recording the increase over the 
 | 2026-12-07 | critic | Sonnet | Phylomorph: critiques 3 and 4 | 125,796 | 34 | 149 s | findings in backlog |
 | 2026-12-07 | builder | Sonnet | Phylomorph: sheen (failed), clouds 1-4, grass sway (wt-gpu, wt-cpu) | 361,734 | 120 | 1,573 s | shipped 949f2fa, 3793063, 16717e6, 92c0583, 06e42b1 |
 | 2026-12-07 | builder | Sonnet | Phylomorph: phone GPU, cost tool, fill, night, fringes | 330,507 | 93 | 1,051 s | shipped 8b3f02b, 7764108, d43081a, 0507ec8, 97b6132 |
+| 2026-12-07 | builder | Sonnet | Phylomorph: fill, sheen, beach, one ambient, drops' fill, night, morning, overcast (wt-cpu) | 640,000 | 230 | 2,300 s | shipped dfc3d70, cd20776, dcbe327, 590308d, 6a8af56, c85b173; morning unfound |
+| 2026-12-07 | builder | Sonnet | Phylomorph: phone framing, night sky, clouds, edges, range, sea, far strip (wt-gpu, wt-look) | 820,000 | 300 | 3,400 s | shipped 0983f89, 7abb048, 1b5132d, d333b2b, 6e9037e, 0b2e5ca, 8d59595, e871b6f, 870b3b1; strip parked |
+| 2026-12-07 | builder | Sonnet | Phylomorph: perf (occlusion, cost tool labels, air march, invalidate, atlas tried) | 520,000 | 175 | 2,900 s | shipped e4f1845, c6cfd17, 314e8f2, 96cd4ae, cf19983; atlas dropped |
+| 2026-12-07 | builder | Sonnet | Phylomorph: one light, Part 1 (steps 1-4, orin's fixes), sea shadow, band, drops' shadows | 900,000 | 330 | 5,200 s | shipped 5f37ddd..d8b6622 (13 commits) |
+| 2026-12-07 | orin | Opus | Phylomorph: one light design, before and after build | 58,000 | 12 | 47 s | build with changes; half built, fixed |
+| 2026-12-07 | critic | Sonnet | Phylomorph: critiques 5 and 6 | 102,000 | 28 | 212 s | findings in backlog |
