@@ -157,3 +157,26 @@ Continued runs (SendMessage) get their own row, recording the increase over the 
 | 2026-12-07 | reviewer | Opus | Phylomorph: air design v2 adversarial round 2 | 55,656 | 5 | 121 s | flaw: drops and ink shading not covered |
 | 2026-12-07 | reviewer | Opus | Phylomorph: air design v3 adversarial round 3 | 58,725 | 4 | 148 s | significant gaps; foundation holds |
 | 2026-12-07 | reviewer | Fable | Phylomorph: air design v4 final round (brief only) | 44,860 | 1 | 93 s | sound, minor notes |
+| 2026-12-07 | reviewer | orin (Opus) | Phylomorph: light and air design v5 words | 19,937 | 2 | 10 s | place, distance, world/page, horizon map |
+| 2026-12-07 | builder | Sonnet | Phylomorph: light step 1, real normals, distance, horizon map, sun path fix (fresh, wt-land, prototype) | 126,557 | 41 | 385 s | shipped d93e364; sunrise/sunset partial (step 2) |
+| 2026-12-07 | builder | Sonnet | Phylomorph: light step 2, Hillaire air, air shadow, one light from the air (fresh, wt-land, prototype) | 153,933 | 66 | 646 s | shipped 39c86d8, 147bc10; dusk sky dark at fixed exposure |
+| 2026-12-07 | builder | Sonnet | Phylomorph: light step 3, radiance buffer, bounded exposure, tone curve, night vision (fresh, wt-land, prototype) | 135,959 | 51 | 666 s | shipped b550a23; sunset zenith, dusk land dim grey |
+| 2026-12-07 | builder | Sonnet | Phylomorph: sun-slider flicker, measure and find (fresh, wt-land, prototype) | 87,362 | 36 | 504 s | measured; cause narrowed to CPU irradiance kinks; continued to fix |
+| 2026-12-07 | builder | Sonnet | Phylomorph: flicker fixes, irradiance table, finer multi-scatter table, key share, AO fade (continued x2; increase only) | 53,768 | 54 | 1410 s | shipped 43fca38, 739b828; land 5.7 vs target 3 |
+| 2026-12-07 | builder | Sonnet | Phylomorph: Land regression (shader broken by my mid-line comment in 71932a6) (fresh, wt-land) | 56,540 | 13 | 95 s | shipped b9a9dee; per-part costs not measured |
+| 2026-12-07 | reviewer | orin (Opus) | Phylomorph: design 14 celestial bodies | 17,097 | 2 | 45 s | ACCRETING near KERNEL; 5 changes applied |
+| 2026-12-07 | research | Sonnet | Phylomorph: prior art for cheap real-time clouds | 46,431 | 5 | 49 s | layered 2D clouds + Nubis parameters recommended |
+| 2026-12-07 | reviewer | orin (Opus) | Phylomorph: design 15 weather | 21,661 | 4 | 15 s | ACCRETING near KERNEL; changes applied |
+| 2026-12-07 | builder | Sonnet | Phylomorph: frame cost by part (npm run cost), shader compile check in quick (fresh, wt-land) | 109,669 | 60 | 632 s | shipped 259df14; desktop 32 ms GPU, 31 ms CPU |
+| 2026-12-07 | builder | Sonnet | Phylomorph: perf pass 1, draw on demand, air volume (fresh, wt-land) | 144,821 | 58 | 900 s | shipped d32d651, 86b2a57; GPU 31.5 to 25.4 ms |
+| 2026-12-07 | reviewer | orin (Opus) | Phylomorph: design 16 study page UI | 20,912 | 4 | 25 s | ACCRETING; changes applied |
+| 2026-12-07 | builder | Sonnet | Phylomorph: perf pass 2, ink fixed cost diagnosis (fresh, wt-land) | 130,336 | 46 | 1427 s | shipped 0820f36 (tool only); frame is CPU-bound: drops rebuilt per frame |
+| 2026-12-07 | planner | Opus (Plan) | Phylomorph: design, drops projected on GPU (read-only) | 92,169 | 16 | 148 s | plan saved meta/history/2026-12-07-drops-on-gpu-plan.md |
+| 2026-12-07 | reviewer | orin (Opus) | Phylomorph: drops-on-GPU plan | 23,330 | 4 | 22 s | ACCRETING; 6 changes applied |
+| 2026-12-07 | reviewer | orin (Opus) | Phylomorph: design 17 land form and world number | 18,519 | 3 | 10 s | changes applied; label World |
+| 2026-12-07 | builder | Sonnet | Phylomorph: iPhone white night ground (fresh, wt-cam) | 80,276 | 36 | 241 s | not reproduced; clamp shipped d2e8263 |
+| 2026-12-07 | builder | Sonnet | Phylomorph: reuse unchanged drops between frames (fresh, wt-land) | 111,078 | 55 | 1433 s | shipped a908f75; sun frame 26 to 5 ms; turn 53 ms |
+| 2026-12-07 | builder | Sonnet | Phylomorph: Diagnostics panel (fresh, wt-cam) | 79,697 | 29 | 240 s | shipped 8908e4b |
+| 2026-12-07 | builder | Sonnet | Phylomorph: iPhone white view hunt, NaN/Inf hardening (fresh, wt-fwd) | 70,442 | 23 | 207 s | shipped 6a2efca; not reproduced |
+| 2026-12-07 | builder | Sonnet | Phylomorph: study page UI design 16, Land first (fresh, wt-cam) | 110,551 | 33 | 352 s | shipped 1216599 |
+| 2026-12-07 | reviewer | orin (Opus) | Phylomorph: design 16 merge review | 26,191 | 4 | 19 s | DRIFTED mildly; cleanup queued |
