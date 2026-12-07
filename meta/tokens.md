@@ -143,3 +143,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-07 | builder | Sonnet | Phylomorph: sky as a sphere, first pass (fresh, wt-land, prototype) | 91,396 | 23 | 148 s | partial: no gradient yet |
 | 2026-12-07 | builder | Sonnet | Phylomorph: sky as a sphere, second pass (continued, wt-land, prototype) | 105,493 | 32 | 231 s | partial: worktree left mid-merge; no gradient |
 | 2026-12-07 | orin | Opus | Phylomorph: pattern source up review | 14,074 | 1 | 12 s | done |
+| 2026-12-07 | builder | Sonnet | Phylomorph: sky gradient by up, overview colour (fresh, wt-land, prototype) | 118,409 | 41 | 298 s | partial |
