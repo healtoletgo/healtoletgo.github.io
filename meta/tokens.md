@@ -126,3 +126,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | orin | Opus | Phylomorph: merge review camera step 1 | 27,829 | 3 | 21 s | merge with fixes |
 | 2026-12-06 | builder | Sonnet | Phylomorph: design 12 step 1, the camera (fresh+2 resumes, wt-cam, prototype) | 88,752 | 25+5 | 660 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph: design 12 step 2, 3-D drops/strokes (fresh+1 resume, wt-cam, prototype) | 92,881 | 28 | 234 s | done |
+| 2026-12-06 | builder | Sonnet | Phylomorph: design 12 step 3, 3-D tree (fresh, wt-cam, prototype) | 84,012 | 21 | 228 s | done |
