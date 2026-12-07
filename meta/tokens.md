@@ -208,3 +208,14 @@ Continued runs (SendMessage) get their own row, recording the increase over the 
 | 2026-12-07 | builder | Sonnet | Phylomorph: terrain round 3, range looms (fresh, wt-fwd) | 80,270 | 33 | 229 s | shipped e890d61; dash fix in gl.ts denied |
 | 2026-12-07 | designer | Opus (main thread) | Phylomorph: Land session (light, UI, iPhone, terrain, moon, weather, tree) | session est. $60.64 | | API 3h45m, wall 4h32m | week 8% used; builders 39% of 24h usage |
 | 2026-12-07 | builder | Sonnet | Phylomorph: ground one-sided, no dashes (fresh, wt-fwd) | 53,070 | 21 | 164 s | shipped b8c8b3d |
+| 2026-12-07 | critic | Sonnet | Phylomorph: critique 1, Land grid (new agent type) | 60,861 | 16 | 86 s | 8 findings; sea missing confirmed |
+| 2026-12-07 | builder | Sonnet | Phylomorph: sea in view (fresh, wt-sea) | 76,977 | 35 | 200 s | shipped e0246aa |
+| 2026-12-07 | builder | Sonnet | Phylomorph: ridge air-shadow baked (fresh, wt-gpu) | 86,308 | 33 | 842 s | shipped 79f8125; phone GPU 192 -> 75 ms |
+| 2026-12-07 | builder | Sonnet | Phylomorph: coast bay, default view (fresh, wt-sea) | 59,596 | 22 | 183 s | shipped bcf773c |
+| 2026-12-07 | builder | Sonnet | Phylomorph: smooth shore, tree right (fresh, wt-sea) | 71,580 | 31 | 289 s | shipped 487e1f0 |
+| 2026-12-07 | builder | Sonnet | Phylomorph: GPU round 2, moon march, soft shadow (fresh, wt-gpu) | 64,526 | 25 | 690 s | shipped c7f3113; ~45-55 ms |
+| 2026-12-07 | builder | Sonnet | Phylomorph: ground light direction (fresh, wt-sea) | 76,989 | 33 | 257 s | shipped 54fec38; partial |
+| 2026-12-07 | critic | Sonnet | Phylomorph: critique 2 | 54,360 | 16 | 135 s | clouds missing, box shadow, dull afternoon |
+| 2026-12-07 | builder | Sonnet | Phylomorph: render scale in motion (fresh, wt-gpu) | 55,917 | 19 | 482 s | shipped 077710d; phone 35-46 ms |
+| 2026-12-07 | builder | Sonnet | Phylomorph: clouds draw; box shadow (fresh, wt-sea) | 80,158 | 43 | 330 s | shipped 7c4e5e4, ec8d8de; box not found |
+| 2026-12-07 | builder | Sonnet | Phylomorph: CPU profile, breath held back (fresh, wt-cpu) | 88,859 | 43 | 1,668 s | in ec8d8de; sun change 148 -> 25 ms CPU; over budget 3x |
