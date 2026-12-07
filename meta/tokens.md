@@ -147,3 +147,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-07 | builder | Sonnet | Phylomorph: pattern on meshes / glow order (fresh, wt-land, prototype) | 68,092 | 22 | 73 s | done: sky graded |
 | 2026-12-07 | orin | Opus | Phylomorph: sky sphere merge review | 40,511 | 5 | 42 s | done: 2 bugs, 3 removals |
 | 2026-12-07 | orin | Opus | Phylomorph: design 13 Air review | 25,602 | 4 | 43 s | approved with 4 changes |
+| 2026-12-07 | builder | Sonnet | Phylomorph: air scattering sky and stars (fresh, wt-land, prototype) | 119,064 | 27 | 294 s | partial: eye good, overview wrong |
