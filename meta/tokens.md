@@ -149,3 +149,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-07 | orin | Opus | Phylomorph: design 13 Air review | 25,602 | 4 | 43 s | approved with 4 changes |
 | 2026-12-07 | builder | Sonnet | Phylomorph: air scattering sky and stars (fresh, wt-land, prototype) | 119,064 | 27 | 294 s | partial: eye good, overview wrong |
 | 2026-12-07 | builder | Sonnet | Phylomorph: air units fix (fresh, wt-land, prototype) | 91,666 | 30 | 225 s | partial: units fixed; mountains pre-hazed, stars |
+| 2026-12-07 | builder | Sonnet | Phylomorph: air mountain colours + stars (continued; increase only) | 6,331 | 4 | 41 s | partial: haze still strong |
