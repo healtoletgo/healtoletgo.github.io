@@ -185,3 +185,4 @@ Continued runs (SendMessage) get their own row, recording the increase over the 
 | 2026-12-07 | builder | Sonnet | Phylomorph: view fills the window on iPhone (fresh, wt-cam) | 48,299 | 17 | 138 s | shipped 1a772c2 |
 | 2026-12-07 | builder | Sonnet | Phylomorph: diagnose Land tree vs originals (fresh, wt-fwd) | 92,692 | 40 | 265 s | Land draws a substitute; port leaf() and bough |
 | 2026-12-07 | builder | Sonnet | Phylomorph: drops projected on GPU, production (fresh, wt-land) | 233,992 | 107 | 1437 s | partial; uncommitted; gate blocked by machine load |
+| 2026-12-07 | builder | Sonnet | Phylomorph: launched browsers always die with their script (fresh, wt-cam) | 53,048 | 10 | 89 s | shipped 856ac64 |
