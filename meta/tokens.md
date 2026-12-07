@@ -138,3 +138,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-07 | builder | Sonnet | Phylomorph: land in real metres (fresh, wt-land, prototype) | 73,491 | 19 | 236 s | done |
 | 2026-12-07 | builder | Sonnet | Phylomorph: land viewer controls (fresh, wt-cam, prototype) | 74,256 | 17 | 223 s | done |
 | 2026-12-07 | orin | Opus | Phylomorph: sky as a sphere review | 20,966 | 3 | 21 s | done |
+| 2026-12-07 | builder | Sonnet | Phylomorph: npm run shot + CLAUDE.md map (fresh, wt-cam, prototype) | 59,062 | 13 | 105 s | done |
