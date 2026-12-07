@@ -180,3 +180,8 @@ Continued runs (SendMessage) get their own row, recording the increase over the 
 | 2026-12-07 | builder | Sonnet | Phylomorph: iPhone white view hunt, NaN/Inf hardening (fresh, wt-fwd) | 70,442 | 23 | 207 s | shipped 6a2efca; not reproduced |
 | 2026-12-07 | builder | Sonnet | Phylomorph: study page UI design 16, Land first (fresh, wt-cam) | 110,551 | 33 | 352 s | shipped 1216599 |
 | 2026-12-07 | reviewer | orin (Opus) | Phylomorph: design 16 merge review | 26,191 | 4 | 19 s | DRIFTED mildly; cleanup queued |
+| 2026-12-07 | builder | Sonnet | Phylomorph: WebKit repro of iPhone white view (fresh, wt-fwd) | 63,147 | 24 | 206 s | shipped bebbd2d; framebuffer size mismatch found |
+| 2026-12-07 | builder | Sonnet | Phylomorph: study UI cleanup after orin (fresh, wt-cam) | 55,662 | 14 | 84 s | shipped 3d029ea |
+| 2026-12-07 | builder | Sonnet | Phylomorph: view fills the window on iPhone (fresh, wt-cam) | 48,299 | 17 | 138 s | shipped 1a772c2 |
+| 2026-12-07 | builder | Sonnet | Phylomorph: diagnose Land tree vs originals (fresh, wt-fwd) | 92,692 | 40 | 265 s | Land draws a substitute; port leaf() and bough |
+| 2026-12-07 | builder | Sonnet | Phylomorph: drops projected on GPU, production (fresh, wt-land) | 233,992 | 107 | 1437 s | partial; uncommitted; gate blocked by machine load |
