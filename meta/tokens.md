@@ -116,3 +116,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: sun orbits the land, great circle (fresh, pub, prototype; picture failed) | 97,897 | 45 | 570 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph: hand bands and edge (fresh, wt-hand, prototype) | 79,182 | 41 | 503 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph: land step 1, compressed ground study (fresh, wt-land, prototype) | 100,357 | 35 | 488 s | done |
+| 2026-12-06 | builder | Sonnet | Phylomorph: land round 2 (fresh, wt-land, prototype) | 110,422 | 39 | 395 s | done |
