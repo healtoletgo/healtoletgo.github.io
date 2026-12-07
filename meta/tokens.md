@@ -108,3 +108,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: recover stranded check scripts (fresh, wt-scripts, production) | (running) | - | - | 3 checks fail on main |
 | 2026-12-06 | builder | Sonnet | Phylomorph: leaf jump cause + side (fresh, pub, prototype; method named) | 48,660 (cumulative) | 15 | 119 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph: one sun arc with horizon (fresh, wt-leaf, prototype) | 62,740 | 29 | 393 s | partial; Sky orbit to verify |
+| 2026-12-06 | builder | Sonnet | Phylomorph: sky follows time (fresh, pub, prototype) | 75,515 | 26 | 927 s | done |
