@@ -10,7 +10,7 @@ healtoletgo.com. Work here reaches out to the sibling projects in ~/projects:
 | bellandsilence (was bellsynth) | healtoletgo/bell-and-silence | bell.healtoletgo.com |
 | phylomorph, split out of bellsynth | healtoletgo/phylomorph | phylomorph.healtoletgo.com |
 
-**Start here:** the latest file in `meta/history/`. Today that is `2026-12-06-reorg-done-handoff.md`: the reorganization, done, with
+**Start here:** the latest file in `meta/history/`. For Phylomorph's Land study, read ~/projects/phylomorph/meta/history/2026-12-07-land-evening-handoff.md. Today that is `2026-12-06-reorg-done-handoff.md`: the reorganization, done, with
 the state of every repo.
 
 **How we work:** https://healtoletgo.com/working.html.
