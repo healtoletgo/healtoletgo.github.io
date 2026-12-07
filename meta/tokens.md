@@ -136,3 +136,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-07 | orin | Opus | Phylomorph: drag-to-turn review | 14,718 | 1 | 9 s | done |
 | 2026-12-07 | orin | Opus | Phylomorph: fullscreen, pinch, pan review (continued) | 2,039 | 1 | 31 s | done |
 | 2026-12-07 | builder | Sonnet | Phylomorph: land in real metres (fresh, wt-land, prototype) | 73,491 | 19 | 236 s | done |
+| 2026-12-07 | builder | Sonnet | Phylomorph: land viewer controls (fresh, wt-cam, prototype) | 74,256 | 17 | 223 s | done |
