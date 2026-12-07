@@ -118,3 +118,4 @@ Continued runs (SendMessage) get their own row.
 | 2026-12-06 | builder | Sonnet | Phylomorph: land step 1, compressed ground study (fresh, wt-land, prototype) | 100,357 | 35 | 488 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph: land round 2 (fresh, wt-land, prototype) | 110,422 | 39 | 395 s | done |
 | 2026-12-06 | builder | Sonnet | Phylomorph: land round 3, log compression (fresh, wt-land, prototype) | 69,895 | 19 | 226 s | done |
+| 2026-12-06 | builder | Sonnet | Phylomorph: land round 4 + eye view (continued, wt-land, prototype) | 113,207 | 40 | 688 s | done |
