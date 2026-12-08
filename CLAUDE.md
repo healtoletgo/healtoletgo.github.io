@@ -15,10 +15,6 @@ the state of every repo.
 
 **Memory:** each project keeps its own, outside git: `~/.claude/projects/-Users-svincent-projects-<project>/memory/MEMORY.md`. Working on Phylomorph or Bell & Silence from here, read that index first.
 
-**How we work:** https://healtoletgo.com/working.html.
-- Opus designs, decides and judges. Sonnet builders do the work, Haiku runners do mechanical jobs, and orin (on Opus) does
-  design review. No Fable.
-- Briefs are small in both directions.
-- Publish small changes often.
+**How we work:** https://healtoletgo.com/working.html, summarised in `~/.claude/CLAUDE.md`; the agents are user-level (`~/.claude/agents/`). Start sessions in the project the work is in; start here only for the site or work across repos.
 
 Everything committed to this repo is served publicly by GitHub Pages. Keep secrets and private notes out of it.
