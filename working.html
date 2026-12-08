@@ -92,15 +92,15 @@ budget      tool calls or minutes, in proportion to the job
 escalate    when to stop and ask
 return      the word cap and the shape below</pre>
 
-<h3>Mode: prototype or production</h3>
-<p>How much an agent proves before it hands back is set by one field, <code>mode</code>. Shawn swings it: <strong>prototype</strong> while exploring, to get something running and looked at fast; <strong>production</strong> when the work has to last. A session may name a default once; a brief's <code>mode</code> wins over it, and any field a brief states wins over the mode's defaults. There are two values only. Anything in between is a brief overriding a field, not a third mode.</p>
+<h3>Mode: fix, prototype or production</h3>
+<p>How much an agent proves before it hands back is set by one field, <code>mode</code>. <strong>fix</strong> for one defect the designer has already found and placed (file and spot), which needs little context; Shawn swings the other two: <strong>prototype</strong> while exploring, to get something running and looked at fast; <strong>production</strong> when the work has to last. A session may name a default once; a brief's <code>mode</code> wins over it, and any field a brief states wins over the mode's defaults. There are three values only. Anything in between is a brief overriding a field, not a third mode.</p>
 <div class="scroll"><table>
-  <tr><th></th><th>prototype</th><th>production</th></tr>
-  <tr><td>Do</td><td>The least that makes the change run. Stop as soon as it does.</td><td>The change, finished: tests for it, cleanup, review.</td></tr>
-  <tr><td>Acceptance</td><td>The quick check (seconds), and one picture, looked at, showing the change took.</td><td>The <strong>full check</strong>: the check, tests for the change, and the look composite in every style by day and by night.</td></tr>
-  <tr><td>Skip</td><td>New tests, the check, lint-driven refactors, multi-moment or multi-style composites.</td><td>Nothing.</td></tr>
-  <tr><td>Budget</td><td>About 15 tool calls.</td><td>In proportion to the job.</td></tr>
-  <tr><td>Return</td><td>Under 80 words: what changed, the picture's path, what is broken.</td><td>Under 200 words, the full shape below.</td></tr>
+  <tr><th></th><th>fix</th><th>prototype</th><th>production</th></tr>
+  <tr><td>Do</td><td>Fix the one named defect. Read only the place the brief names.</td><td>The least that makes the change run. Stop as soon as it does.</td><td>The change, finished: tests for it, cleanup, review.</td></tr>
+  <tr><td>Acceptance</td><td>The quick check; a picture only if the brief asks.</td><td>The quick check (seconds), and one picture, looked at, showing the change took.</td><td>The <strong>full check</strong>: the check, tests for the change, and the look composite in every style by day and by night.</td></tr>
+  <tr><td>Skip</td><td>Design pages, other files, anything not the defect.</td><td>New tests, the check, lint-driven refactors, multi-moment or multi-style composites.</td><td>Nothing.</td></tr>
+  <tr><td>Budget</td><td>About 6 tool calls.</td><td>About 15 tool calls.</td><td>In proportion to the job.</td></tr>
+  <tr><td>Return</td><td>Under 40 words: the change and the check's result.</td><td>Under 80 words: what changed, the picture's path, what is broken.</td><td>Under 200 words, the full shape below.</td></tr>
 </table></div>
 <p><strong>The quick check</strong> proves only that what was just made is built: it compiles, types and lints (<code>npm run quick</code> in Phylomorph, about 1.5 seconds; a whole publish takes about 6). Prototype work ships on it. Whether it looks and behaves right is Shawn's own look and drag, minutes later, which no automatic check matches; regression suites and look checks that grow with the project are not for prototyping. <strong>The full check</strong> (<code>npm run check</code>, about 25 seconds, mostly the Chrome look checks) is for production. <strong>Promoting</strong> prototype work means a new brief with <code>mode: production</code> for the same change. The mode is never flipped in place.</p>
 
