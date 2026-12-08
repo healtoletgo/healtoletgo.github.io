@@ -13,6 +13,8 @@ healtoletgo.com. Work here reaches out to the sibling projects in ~/projects:
 **Start here:** the latest file in `meta/history/`. For Phylomorph, read ~/projects/phylomorph/meta/history/2026-12-08-mountains-handoff.md. Today that is `2026-12-06-reorg-done-handoff.md`: the reorganization, done, with
 the state of every repo.
 
+**Memory:** each project keeps its own, outside git: `~/.claude/projects/-Users-svincent-projects-<project>/memory/MEMORY.md`. Working on Phylomorph or Bell & Silence from here, read that index first.
+
 **How we work:** https://healtoletgo.com/working.html.
 - Opus designs, decides and judges. Sonnet builders do the work, Haiku runners do mechanical jobs, and orin (on Opus) does
   design review. No Fable.
